@@ -1,3 +1,4 @@
+import {workSearchIndex} from './editions.mjs';
 export const languages = ['ko', 'en', 'vi'];
 
 export function resolveLanguage(requested, saved) {
@@ -34,8 +35,9 @@ export function localizeData(base, bundle, allBundles, language) {
       ...allBundles.flatMap(b=>[term(b,e.region),term(b,e.setting),term(b,e.kind),term(b,e.review)])].join(' ');
     Object.defineProperty(e,'searchText',{value,enumerable:false});
   }
+  const workTerms = workSearchIndex(result.sources,allBundles);
   for (const s of result.sources) {
-    const value=[texts('sources',s.id),...(s.creatorIds||[]).map(id=>texts('people',id)), ...(s.topics || []).flatMap(topic=>allBundles.map(b=>term(b,topic))),
+    const value=[texts('sources',s.id),workTerms.get(s.workId),...(s.creatorIds||[]).map(id=>texts('people',id)), ...(s.topics || []).flatMap(topic=>allBundles.map(b=>term(b,topic))),
       ...allBundles.map(b=>term(b,s.genre))].join(' ');
     Object.defineProperty(s,'searchText',{value,enumerable:false});
   }

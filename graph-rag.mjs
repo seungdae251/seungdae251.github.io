@@ -1,4 +1,5 @@
 // Local, extractive graph-assisted RAG. No network, embeddings or LLM calls.
+import {workSearchIndex} from './editions.mjs';
 export const LANES = ['war', 'us', 'korea'];
 const fold = text => String(text ?? '').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replaceAll('đ','d');
 const stop = new Set('the a an of in on and or to for is was were how what when why with from about did does do are this that 어떻게 무엇 관련 대한 상황 알려줘 hãy những của và là trong về'.split(' '));
@@ -28,6 +29,7 @@ export function sourceTopicsForEvent(source, eventId) {
   return source.topics || [];
 }
 export function buildGraph(data,bundles) {
+  const workTerms=workSearchIndex(data.sources,Object.values(bundles));
   const nodes=[],edges=[];
   const add = (collection,kind,record) => {
     const locales=Object.fromEntries(Object.entries(bundles).map(([lang,b])=>{
@@ -44,7 +46,8 @@ export function buildGraph(data,bundles) {
       Object.values(bundles).map(b=>[...topics.map(topic=>b.terms[topic]),b.terms[record.region],b.terms[record.setting],record.publisher,...(record.creators||[])].filter(Boolean).join(' ')).join(' ');
     nodes.push({id:record.id,kind,locales,date:record.date,precision:record.precision,endDate:record.endDate,dateDisputed:record.dateDisputed,review:record.review,
       country,setting:record.setting,topics,genre:record.genre,timeline:record.timeline,sourceIds:record.sourceIds||[record.id],url:record.url,originalTitle:record.originalTitle,
-      originalName:record.originalName,relatedEventIds:record.relatedEventIds,evidenceFamily:record.evidenceFamily,reviewScope:record.reviewScope,collectionStatus:record.collectionStatus,language:record.language,creatorIds:record.creatorIds,search});
+      workId:record.workId,editionKind:record.editionKind,translationOf:record.translationOf,editionOf:record.editionOf,
+      originalName:record.originalName,relatedEventIds:record.relatedEventIds,evidenceFamily:record.evidenceFamily,reviewScope:record.reviewScope,collectionStatus:record.collectionStatus,language:record.language,creatorIds:record.creatorIds,search:search+(workTerms.get(record.workId)||'')});
   };
   data.events.forEach(e=>add('events','event',e));
   data.people.forEach(p=>add('people','person',p));
@@ -66,6 +69,7 @@ export function buildGraph(data,bundles) {
   for(const s of data.sources){
     for(const pid of s.creatorIds||[])edge(s.id,pid,'authoredBy',[s.id]);
     if(s.translationOf)edge(s.id,s.translationOf,'edition',s.verificationUrls?.length?[s.id]:[]);
+    if(s.editionOf)edge(s.id,s.editionOf,'sameWork',[s.id]);
     for(const eid of s.relatedEventIds||[])if(!edges.some(e=>e.from===eid&&e.to===s.id))edge(eid,s.id,'relatedMaterial',[s.id]);
   }
   const byURL=new Map();

@@ -1,0 +1,41 @@
+{
+  "aliases": {
+    "미라이": "My Lai massacre",
+    "선미": "Son My massacre",
+    "my lai": "My Lai massacre",
+    "son my": "Son My massacre",
+    "하미": "Ha My massacre Vietnam",
+    "ha my": "Ha My massacre Vietnam",
+    "퐁니": "Phong Nhi massacre Vietnam",
+    "퐁니 퐁넛": "Phong Nhi massacre Vietnam",
+    "퐁니 퐁녓": "Phong Nhi massacre Vietnam",
+    "phong nhi": "Phong Nhi massacre Vietnam",
+    "phong nhi phong nhat": "Phong Nhi massacre Vietnam",
+    "미라이 학살": "My Lai massacre",
+    "하미 학살": "Ha My massacre Vietnam",
+    "선미 학살": "Son My massacre",
+    "빈안": "Binh An massacre Vietnam",
+    "선탕": "Son Thang massacre Vietnam",
+    "베트남전 민간인 학살": "Vietnam war civilian massacres",
+    "베트남전쟁 민간인 학살": "Vietnam war civilian massacres",
+    "한국군 민간인 학살": "South Korean troops Vietnam massacres",
+    "베트남전쟁": "Vietnam War",
+    "베트남전": "Vietnam War",
+    "베트남 전쟁": "Vietnam War",
+    "민간인 학살": "Vietnam war civilian massacres",
+    "학살": "Vietnam war civilian massacres",
+    "한국군": "South Korean troops Vietnam massacres",
+    "고엽제": "Agent Orange Vietnam"
+  },
+  "patterns": {
+    "WAR": "베트남\\s*전쟁|베트남전(?:참전|(?:에서|의|이|에|과|을|은|후|도)?\\b)|월남전|베트남\\s*파병|파월\\s*(?:장병|한국군)|베트남\\s*피에타|구정\\s*대공세|통킹만\\s*사건|펜타곤\\s*페이퍼|퐁니\\W*퐁[넛녓]|\\b(?:viet\\s*nam(?:ese)? (?:war|conflict)|war in viet\\s*nam|chien tranh viet nam|khang chien chong my|tet offensive|paris peace accords|pentagon papers|phong nhi\\W+(?:(?:va|and) )?phong nhat|hiep dinh paris 1973)\\b",
+    "VILLAGES": "퐁니|퐁넛|퐁녓|하미|미라이|선미|빈안|빈호아|토럼|지엔니엔|투이보|\\b(?:son my|my lai|ha my|binh hoa|phuoc binh|dien nien|phong nhi|phong nhat)\\b",
+    "INCIDENT": "학살|위령|생존자|유가족|국가배상|민간인\\s*피해|전쟁\\s*범죄|(?:퐁니|미라이|하미)\\s*(?:마을\\s*)?사건|\\b(?:tham sat|tuong niem|massacre|survivors?|memorial|commemoration|war crimes?)\\b",
+    "VIETNAM": "베트남|빈딘성|푸옌성|꽝남성|꽝응아이성|카인호아성|\\b(?:viet\\s*nam|quang ngai|quang nam|binh dinh|phu yen)\\b",
+    "WAR_EVIDENCE": "학살|고엽제|한국군\\s*민간인|미군\\s*폭격|전쟁\\s*범죄|\\b(?:tham sat|massacre|agent orange|chat doc da cam|war crimes?)\\b",
+    "NOTICES": "평화\\s*(?:기행|여행|탐방)|참가자?\\s*(?:모집|신청|접수)|모집\\s*(?:공고|안내)|\\[모집\\]|(?:수강생|자원봉사자|참여자|탐방단|기행단)\\s*모집|(?:행사|강연|기행)\\s*(?:신청|안내)|(?:기사|뉴스|보도)\\s*(?:모음|모아보기|스크랩)|뉴스레터|소식지|후원자|후원\\s*모집|기부금|결산|이사회|채용|정기총회|시상식|재단.*수상|\\b(?:peace (?:tours?|trips?)|group tours?|tour registration|register now|call for participants|newsletter|(?:news|press|media|monthly) (?:round[- ]?up|digest)|fundraiser|danh sach nha tai tro|dang ky tham gia|tuyen tinh nguyen vien|diem bao|tong hop tin tuc|du lich hoa binh|hanh trinh hoa binh)\\b",
+    "OTHER_CONTEXT": "베트남전(?!쟁).*(?:축구|야구|배구|농구|대표팀|경기\\s*결과|\\d+\\s*[:대-]\\s*\\d+)|(?:축구|야구|배구|농구|대표팀).*베트남전(?!쟁)|\\b(?:tai nan giao thong|sino[- ]vietnamese war|china[- ]vietnam war)\\b",
+    "ERA_COHORT": "\\bvietnam war[\\s‐‑–—-]+era\\s+(?:us\\s+)?(?:veterans?|cohort|population)\\b",
+    "FOCUS": "\\b(?:viet\\s*nam|vietnamese|viet cong)\\b.{0,100}\\b(?:atrocities|bombing|warfare|wartime violence|hamlet evaluation system|pacification|massacres?|counterinsurgency)\\b|\\b(?:atrocities|bombing|wartime violence|warfare|hamlet evaluation system|pacification|massacres?|counterinsurgency)\\b.{0,100}\\b(?:viet\\s*nam|vietnamese|viet cong)\\b|\\b(?:my lai|son my|phong nhi|ha my)\\b.{0,50}\\b(?:memory|survivors?|justice|atrocity|killings?|massacres?|war)\\b|\\b(?:massacre|killings?|atrocity|atrocities|trial|war crimes?|memory)\\b.{0,50}\\b(?:my lai|son my|phong nhi|ha my)\\b"
+  }
+}

@@ -1,0 +1,197 @@
+.ih-home {
+  --ih-brown: #81563d;
+  --ih-rule: #c4cabb;
+}
+.ih-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, .88fr);
+  grid-template-areas: "lead photo" "questions questions" "news news";
+  align-items: center;
+  gap: clamp(16px, 2vw, 30px) clamp(28px, 5vw, 85px);
+  padding-top: clamp(20px, 3.5vw, 50px);
+}
+.ih-lead { grid-area: lead; min-width: 0; }
+.ih-hero.ih-searching { display: block; }
+.ih-searching .ih-lead { max-width: 720px; }
+.ih-after-results:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-areas: "questions photo" "news news";
+  align-items: start;
+  gap: 24px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--ih-rule);
+}
+.ih-lead h1 {
+  margin: 0;
+  font-family: var(--serif, Georgia, serif);
+  color: #243e35;
+  font-size: clamp(2.45rem, 4.5vw, 4.65rem);
+  line-height: 1.09;
+  font-weight: 550;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.ih-lead h1 em { font-style: normal; color: var(--ih-brown); }
+.ih-lead > p {
+  margin: 12px 0 20px;
+  max-width: 58ch;
+  font-size: clamp(.92rem, 1.3vw, 1.06rem);
+  line-height: 1.65;
+  color: #4b5c52;
+  text-wrap: pretty;
+}
+.ih-home .ps-finder { border: 0; padding: 0; border-radius: 0; background: none; }
+.ih-search-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 12px; margin-bottom: 7px; }
+.ih-home .ps-query-label { margin: 0; }
+.ih-search-heading a { color: #335140; font-size: .87rem; text-underline-offset: .24em; }
+.ih-home .ps-input-wrap {
+  border: 1.5px solid #516859;
+  border-radius: 5px;
+  background: #fffef9;
+  box-shadow: 0 2px 5px #243e3508;
+}
+.ih-home .ps-input-wrap input { min-height: 49px; }
+.ih-home .ps-examples { margin-top: 4px; }
+.ih-photo { grid-area: photo; min-width: 0; align-self: center; }
+.ih-photo figure { margin: 0; }
+.ih-photo .media-image-wrap {
+  background: #e4e7dd;
+  border-radius: 3px;
+  overflow: hidden;
+  position: relative;
+}
+.ih-photo img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.ih-photo figcaption {
+  margin-top: 7px;
+  font-size: .76rem;
+  line-height: 1.55;
+  color: #4a5d51;
+}
+.ih-photo .media-credit { display: block; }
+.ih-photo figcaption a { color: inherit; }
+.ih-photo figcaption > a { display: inline-block; }
+.ih-photo .media-error { margin: 0; padding: 12px; }
+.ih-courses {
+  grid-area: questions;
+  min-width: 0;
+  margin-top: 2px;
+  padding: clamp(14px, 2vw, 23px);
+  background: #e9eddf;
+  border-top: 2px solid #758c74;
+}
+.ih-course-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 20px;
+}
+.ih-course-heading h2 { margin: 0; font-size: 1rem; }
+.ih-course-heading h2 a { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .3rem .9rem; min-height: 36px; text-decoration: none; }
+.ih-course-heading h2 a:hover, .ih-course-heading h2 span { text-decoration: underline; text-underline-offset: .25em; }
+.ih-course-heading h2 span { font-size: .85rem; font-weight: 500; }
+.ih-timeline {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  font-size: .85rem;
+  color: #335140;
+  text-underline-offset: 4px;
+}
+.ih-courses .qr-track { border-top:1px solid #b5c0ad; }
+.ih-courses li + li { border-inline-start:1px solid #bcc8b8; }
+.ih-courses li > a {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto 1fr;
+  align-items:start; gap:6px 12px; height:100%; padding:15px 20px;
+  color:#243e35; text-decoration:none;
+}
+.ih-courses li > a:hover { background:#e0e7d8; }
+.ih-course-heading .ih-timeline { margin-inline-start:8px; }
+.ih-course-years { color: #526350; font-size: .74rem; font-variant-numeric: tabular-nums; }
+.ih-course-question { grid-row: 2; font-family: var(--serif, Georgia, serif); font-size: clamp(1.02rem, 1.55vw, 1.2rem); line-height: 1.45; font-weight: 600; text-wrap: pretty; overflow-wrap: anywhere; }
+.ih-arrow { grid-row: 2; grid-column: 2; font-size: 1.08rem; }
+.ih-courses a:hover .ih-course-question, .ih-courses a:focus-visible .ih-course-question { text-decoration: underline; text-underline-offset: .23em; }
+.ih-home .ps-tools { margin-top: clamp(19px, 2.5vw, 35px); }
+.ih-home .ps-types button { min-height: 44px; }
+.ih-home .ps-group h2 { font-family: var(--serif, Georgia, serif); }
+.ih-news {
+  grid-area: news;
+  min-width: 0;
+  color: #243e35;
+  overflow-wrap: anywhere;
+  border-top: 2px solid var(--ih-brown);
+  padding: 16px 0 0;
+  scroll-margin-top: 16px;
+}
+.ih-news [hidden] { display: none; }
+.ih-news h2 { margin: 0; font-family: var(--serif, Georgia, serif); font-size: 1.35rem; }
+.ih-news p { margin: 6px 0; font-size: .9rem; line-height: 1.55; }
+.ih-news .ih-news-status, .ih-news-byline { color: #536358; font-size: .8rem; }
+.ih-news .ih-incomplete { color: #814423; }
+.ih-news :lang(ko) { word-break: keep-all; }
+.ih-news-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(16px, 2.2vw, 30px);
+  margin: 14px 0 0;
+  list-style: none;
+  padding: 0;
+}
+.ih-news-list li { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--ih-rule); padding: 14px 0; line-height: 1.55; }
+.ih-news-meta { font-size: .8rem; color: var(--ih-brown); font-weight: 650; }
+.ih-news-list a { color: inherit; font: 600 1.08rem/1.5 var(--serif, Georgia, serif); text-decoration: none; text-wrap: pretty; }
+.ih-news-list a:hover, .ih-news-list a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+.ih-news-byline { margin-top: auto; }
+.ih-news [data-news-more] {
+  border: 1px solid #96a799;
+  background: transparent;
+  padding: 8px 16px;
+  min-height: 44px;
+  border-radius: 4px;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.ih-news [data-news-more]:hover { background: #e9eddf; }
+@media (max-width: 700px) {
+  .ih-hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "lead" "questions" "photo" "news"; gap: 15px; }
+  .ih-after-results:not([hidden]) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "questions" "photo" "news"; gap: 14px; }
+  .ih-news-list { grid-template-columns: minmax(0, 1fr); }
+  .ih-lead h1 { font-size: clamp(2.05rem, 7vw, 2.8rem); }
+  .ih-lead h1 br { display: none; }
+  .ih-lead > p { margin: 8px 0 14px; }
+  .ih-photo figure { display: grid; grid-template-columns: minmax(85px, 27%) minmax(0, 1fr); align-items: center; gap: 10px; }
+  .ih-photo figcaption { margin: 0; font-size: .72rem; }
+  .ih-photo figcaption a { padding-block: 2px; }
+  .ih-courses { margin-top: 0; }
+  .ih-courses li > a { padding:12px 8px; }
+  .ih-courses li + li { border:0; }
+  .ih-course-question { font-size:1.04rem; }
+  .ih-course-heading .ih-timeline { margin-inline-start:auto; }
+  .ih-home .ps-tools { margin-top: 16px; }
+}
+.ih-home .ps-group li button {
+  grid-template-columns:minmax(0,1fr) clamp(58px, 6vw, 80px);
+  grid-template-rows:auto 1fr;
+  min-height:100px; gap:4px 14px;
+  padding:12px 0; align-content:center;
+}
+.ih-home .ps-item-meta,.ih-home .ps-item-title { grid-column:1; }
+.ih-home .ps-item-title:lang(ko) { word-break:keep-all; }
+.ps-thumbnail {
+  grid-area:1 / 2 / 3 / 3; display:block; width:100%; height:78px;
+  object-fit:contain; object-position:right center; align-self:center;
+}
+.ps-thumbnail:not(.ps-loaded) { opacity:0; }
+.ih-home .ps-group li button:has(.ps-foundation-photo) { grid-template-columns:minmax(0,1fr) clamp(86px, 8vw, 110px); }
+.ps-thumbnail.ps-foundation-photo { object-position: center; height: 84px; }
+.ps-photo-link { display: none; font-size: .8rem; line-height: 1.6; padding-bottom: 12px; text-decoration-color: #8ca69a; overflow-wrap: anywhere; }
+.ps-group li:has(.ps-foundation-photo.ps-loaded) .ps-photo-link { display: block; }
+.ps-photo-link span { display: block; color: #465f54; }
+.ps-photo-credit { margin-block: 18px; padding: 13px 16px; border-left: 3px solid #819782; background: #eff3eb; }
+.ps-photo-credit > * { display: block; font-size: .9rem; }
+.ps-photo-credit small { margin-top: 5px; color: #4b6055; font-size: .82rem; }
+.ih-home [data-ps-group=works] .ps-thumbnail { height:68px; }

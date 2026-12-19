@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-19T18:00:06+09:00",
+  "lastSuccessAt": "2026-12-19T18:00:06+09:00",
+  "total": 12,
+  "succeeded": 12,
+  "added": 0,
+  "updated": 0,
+  "items": [
+    {
+      "title": "Small Revolutionaries: Participation of Children and Youth in the Vietnam War",
+      "url": "https://doi.org/10.1080/0030851x.2026.2778312",
+      "publisher": "Informa UK Limited",
+      "language": "en",
+      "kind": "research",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Electronic Warfare in the Vietnam War",
+      "url": "https://doi.org/10.1109/maes.2026.3722149",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "language": "en",
+      "kind": "research",
+      "published": null,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "Asymmetric Peace? The 1973 Paris Agreement and the Debate over a ‘Decent Interval’ in the Vietnam War",
+      "url": "https://doi.org/10.71261/rlss/4.4.69",
+      "publisher": "International Centre For Sustainable Development and Research",
+      "language": "en",
+      "kind": "research",
+      "published": "2026-12-12",
+      "firstSeen": "2026-12-16"
+    }
+  ]
+}

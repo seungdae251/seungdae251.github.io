@@ -1,6 +1,7 @@
 import {incidentLocalities, incidentEvidence} from './massacre-evidence.mjs';
+import {LITERATURE_GENRES, literaryEdition, workFamily} from './editions.mjs';
 
-export const LITERATURE_GENRES=['novel','poetry','short-fiction'];
+export {LITERATURE_GENRES};
 const fold = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase().replaceAll('đ','d');
 export function filterEvents(data, filters, locale = 'ko') {
   const q = fold((filters.q || '').trim());
@@ -58,6 +59,7 @@ export function exportSelection(data, events, filters) {
 
 export function editionsOf(source, sources) {
   if (!source.workId) return [];
+  if (literaryEdition(source)) return workFamily(source,sources).filter(s=>s.id !== source.id);
   return sources.filter(s => s.id !== source.id && s.workId === source.workId &&
     (s.translationOf || source.translationOf) && (s.language !== source.language));
 }
@@ -86,9 +88,9 @@ export function filterSources(data, filters = {}, eventFilters = {}, locale = 'k
     return (!hasEventFilters || sourceIds.has(s.id) || (s.relatedEventIds || []).some(id=>eventIds.has(id))) &&
       (!q || search.includes(q)) && (!filters.type || s.genre === filters.type) &&
       (!filters.language || s.language === filters.language) && (!filters.topic || (s.topics || []).includes(filters.topic)) &&
-      (!filters.translations || editionsOf(s,data.sources).length > 0);
+      (!filters.translations || editionsOf(s,data.sources).some(e=>e.language !== s.language));
   });
-  return uniqueSources(matches).sort((a,b)=>{
+  return libraryEntries(matches).sort((a,b)=>{
     if(filters.sort==='title')return a.title.localeCompare(b.title,locale);
     if(filters.sort==='region')return a.publisher.localeCompare(b.publisher,locale) || a.title.localeCompare(b.title,locale);
     if(!a.published)return b.published ? 1 : a.title.localeCompare(b.title,locale);
@@ -123,6 +125,18 @@ export function uniqueSources(sources) {
   const byURL = new Map();
   for (const source of sources) if (!byURL.has(source.url)) byURL.set(source.url, source);
   return [...byURL.values()];
+}
+
+// One publisher URL can list distinct hardcovers and paperbacks. Keep the original
+// URL-based counts for evidence and events, but let readers pick either edition.
+export function libraryEntries(sources) {
+  const keys = new Set();
+  return sources.filter(s=>{
+    const key = literaryEdition(s) ? s.id : s.url;
+    if (keys.has(key)) return false;
+    keys.add(key);
+    return true;
+  });
 }
 
 const dateFormatters = new Map();

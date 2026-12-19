@@ -1,3 +1,4 @@
+import {editionLabel, editionPanel, literaryEdition} from './editions.mjs';
 import {languages,resolveLanguage,translate,term} from './i18n.mjs';
 import {dateLabel,LITERATURE_GENRES} from './core.mjs';
 import {COUNTRIES} from './board-core.mjs';
@@ -39,7 +40,7 @@ function localize(next){
 function sourceLinks(ids){
   return [...new Set(ids)].map(id=>node(id)).filter(n=>n?.kind==='source').map(n=>{
     const original=base.sources.find(s=>s.id===n.id),x=n.locales[language];
-    return `<div class="visual-source"><a class="source-link" href="${safeURL(n.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)} ↗<small>${u(`link_${original.linkKind}`)} · ${u('visualOriginalLanguage',{language:t(`lang_${n.language}`)})}</small></a>${n.originalTitle&&x.title!==n.originalTitle?`<p class="original-title">${u('originalTitle')}: <bdi lang="${esc(n.language)}">${esc(n.originalTitle)}</bdi></p>`:''}<p class="visual-small">${esc(x.text)}</p><p class="review-note">${esc(x.note)}</p></div>`;
+    return `<div class="visual-source"><a class="source-link" href="${safeURL(n.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)} ↗<small>${u(`link_${original.linkKind}`)} · ${literaryEdition(original)?esc(editionLabel(original,t))+' · '+u(`lang_${n.language}`):u('visualOriginalLanguage',{language:t(`lang_${n.language}`)})}</small></a>${n.originalTitle&&x.title!==n.originalTitle?`<p class="original-title">${u(literaryEdition(original)?'edTitle':'originalTitle')} · <bdi lang="${esc(n.language)}">${esc(n.originalTitle)}</bdi></p>`:''}<p class="visual-small">${esc(x.text)}</p><p class="review-note">${esc(x.note)}</p></div>`;
   }).join('');
 }
 function render(){
@@ -84,7 +85,10 @@ function renderInspector(){
   const n=node(selected.id),x=n.locales[language],reason=selection.members.get(n.id);
   const previous=selected.path.at(-2),edge=selected.edge;
   html+=`${settingTag(n,language)}<span class="visual-node-meta">${u(`boardKind_${n.kind}`)}${n.genre?' · '+esc(term(bundle,n.genre)):''}</span><h3>${esc(x.title)}</h3>${n.date?`<p>${esc(dateLabel(n,language))}${n.dateDisputed?' · '+u('dateDisputed'):''}</p>`:''}${x.place?`<p class="visual-small">${esc(x.place)}</p>`:''}<p>${esc(x.text)}</p>`;
-  if(LITERATURE_GENRES.includes(n.genre))html+=`<p class="review-note">${u('ragLiterature')}</p>`;
+  if(LITERATURE_GENRES.includes(n.genre)) {
+      const family=base.sources.filter(s=>s.workId===n.workId).map(s=>({...s,...bundle.sources[s.id]}));
+      html+=`<p>${esc(editionLabel(n,t))}</p>${editionPanel(n,family,{t,esc,compact:true})}<p class="review-note">${u('ragLiterature')}</p>`;
+    }
   html+=`<div class="visual-why"><strong>${u('visualWhy')}</strong>${edge&&previous?`${esc(title(previous))}<br>${selected.reverse?'←':'→'} ${esc(relation(edge,selected.reverse))}<br>${u(selected.reverse?'visualEdgeReverse':'visualEdgeForward')}`:u(`visualReason_${reason.reason}`)}${filters.query&&queryMatches(n,filters.query)?`<br>${u('visualQueryMatch')}`:''}</div>`;
   if(n.review)html+=`<p class="visual-small">${esc(term(bundle,n.review))}</p>`;
   if(x.note)html+=`<p class="review-note">${esc(x.note)}</p>`;

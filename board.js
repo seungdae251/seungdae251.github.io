@@ -1,3 +1,4 @@
+import {editionLabel, editionPanel, literaryEdition} from './editions.mjs';
 import {languages,resolveLanguage,translate,term} from './i18n.mjs';
 import {dateLabel,LITERATURE_GENRES} from './core.mjs';
 import {COUNTRIES,LIMITS,createBoard,activeBoard,loadWorkspace,saveWorkspace,addPins,removePin,addHypothesis,
@@ -89,7 +90,7 @@ function renderResults(){
 function sourceLinks(ids){
   return evidenceGroups(ids,graph).map(group=>`<div><p class="muted">${u('boardSourceFamily',{family:group[0].evidenceFamily||t('boardFamilyUnknown')})}</p>${group.map(s=>{
     const x=s.locales[language],original=base.sources.find(r=>r.id===s.id);
-    return `<a class="source-link" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)} ↗<small>${u(`link_${original.linkKind}`)} · ${u(`lang_${s.language}`)}</small></a>${s.originalTitle&&s.originalTitle!==x.title?`<p class="muted">${u('originalTitle')}: <bdi lang="${esc(s.language)}">${esc(s.originalTitle)}</bdi></p>`:''}<p>${esc(x.text)}</p><p class="review-note">${esc(x.note)}</p>`;
+    return `<a class="source-link" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)} ↗<small>${u(`link_${original.linkKind}`)} · ${u(`lang_${s.language}`)}${literaryEdition(original)?' · '+esc(editionLabel(original,t)):''}</small></a>${s.originalTitle&&s.originalTitle!==x.title?`<p class="muted">${u(literaryEdition(original)?'edTitle':'originalTitle')} · <bdi lang="${esc(s.language)}">${esc(s.originalTitle)}</bdi></p>`:''}<p>${esc(x.text)}</p><p class="review-note">${esc(x.note)}</p>`;
   }).join('')}</div>`).join('');
 }
 function renderInspector(){
@@ -108,7 +109,10 @@ function renderInspector(){
     html+=`${settingTag(n,language)}<span class="board-kind">${u(`boardKind_${n.kind}`)}</span><h3>${esc(x.title)}</h3>${n.date?`<p>${esc(dateLabel(n,language))}${n.dateDisputed?` · ${u('dateDisputed')}`:''}</p>`:''}<p>${esc(x.place||'')}</p><p>${esc(x.text)}</p><p class="review-note">${esc(x.note)}</p>`;
     if(n.review)html+=`<p>${esc(term(bundle,n.review))}</p>`;
     if(n.genre)html+=`<p>${esc(term(bundle,n.genre))} · ${u(`lang_${n.language}`)}</p>`;
-    if(LITERATURE_GENRES.includes(n.genre))html+=`<p class="review-note">${u('ragLiterature')}</p>`;
+    if(LITERATURE_GENRES.includes(n.genre)) {
+      const family=base.sources.filter(s=>s.workId===n.workId).map(s=>({...s,...bundle.sources[s.id]}));
+      html+=`<p>${esc(editionLabel(n,t))}</p>${editionPanel(n,family,{t,esc,compact:true})}<p class="review-note">${u('ragLiterature')}</p>`;
+    }
     if(n.kind==='event')html+=`<a href="./?lang=${language}&view=timeline&event=${encodeURIComponent(n.id)}#explore">${u('boardOpenArchive')} ↗</a>`;
     html+=`<div class="board-actions">${!pin?`<button data-add="${esc(n.id)}">${u('boardAdd')}</button>`:`<button data-remove="${esc(n.id)}">${u('boardRemove')}</button>`}<button data-add-evidence="${esc(n.id)}">${u('boardAddEvidence')}</button></div>`;
     if(pin)html+=`<label><span>${u('boardStatus')}</span><select id="board-pin-status">${['unreviewed','relevant','question'].map(s=>`<option value="${s}" ${s===pin.status?'selected':''}>${u(`boardStatus_${s}`)}</option>`).join('')}</select></label><label><span>${u('boardPinNote')}</span><textarea id="board-pin-note" rows="4" maxlength="5000">${esc(pin.note)}</textarea></label>`;

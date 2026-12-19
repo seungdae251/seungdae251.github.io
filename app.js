@@ -2,7 +2,8 @@ import { mountRelationshipExamples } from './relationship-examples.mjs';
 import { mountVillageRelationships } from './village-relationships.mjs';
 import { incidentEvidence, incidentLocalities } from './massacre-evidence.mjs';
 import { historicalSettings, settingTag, chronologySettingTag, laneFlag } from './setting-tag.mjs';
-import { filterEvents, relatedGraph, exportSelection, exportMaterials, filterSources, editionsOf, uniqueSources, dateLabel, LITERATURE_GENRES } from './core.mjs';
+import { filterEvents, relatedGraph, exportSelection, exportMaterials, filterSources, editionsOf, uniqueSources, libraryEntries, dateLabel, LITERATURE_GENRES } from './core.mjs';
+import {editionPanel, editionLabel, literaryEdition} from './editions.mjs';
 import { languages, resolveLanguage, translate, term, localizeData } from './i18n.mjs';
 
 import { mapLocation, defaultMapFilters, parseMapFilters, writeMapFilters, exportMapLocations } from './map-core.mjs';
@@ -15,6 +16,7 @@ const compactLayout=matchMedia('(max-width:960px)');
 
 const $ = selector => document.querySelector(selector);
 const communityLink = $('[data-community-link]');
+const publicReader = document.body.hasAttribute('data-public-reader');
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL = value => { try { const url = new URL(value); return url.protocol === 'https:' ? esc(url.href) : '#'; } catch { return '#'; } };
 let base, data, catalogs, bundle, graphIndex, providers, language = 'ko', filtered = [], currentView = 'compare', selected = 'e-phong', activeDialog = null, sourcesShown = [];
@@ -122,6 +124,7 @@ function setLanguage(next, remember = true, filters = getFilters()) {
   }
   document.querySelectorAll('[data-board-link]').forEach(link=>link.href=`board.html?lang=${language}`);
   document.querySelectorAll('[data-visual-link]').forEach(link=>link.href=`visual-search.html?lang=${language}`);
+  if(publicReader) $('.brand').href=`./?lang=${language}`;
   if (remember) {try {localStorage.setItem('vietnam-peace-language',language);} catch { /* Storage is optional. */ }}
   update();
   if ($('#record-dialog').open && activeDialog) {
@@ -136,7 +139,7 @@ function badge(e) {
   return `<span class="chip ${klass}">${e.dateDisputed ? u('dateDisputed') : label(e.review)}</span>`;
 }
 function originalTitle(s) {
-  return s.title !== s.originalTitle ? `<span class="original-title">${u('originalTitle')}: <bdi lang="${esc(s.language || 'ko')}">${esc(s.originalTitle)}</bdi></span>` : '';
+  return s.title !== s.originalTitle ? `<span class="original-title">${u(literaryEdition(s)?'edTitle':'originalTitle')} · <bdi lang="${esc(s.language || 'ko')}">${esc(s.originalTitle)}</bdi></span>` : '';
 }
 function suggestLink(id) {
   if (!communityLink) return '';
@@ -383,6 +386,13 @@ function renderRag() {
   const kindLabel=n=>n.kind==='event'?u('records'):n.kind==='person'?u('people'):u('sources');
   $('#result-count').textContent=t('ragResult',{count:result?.items.length||0});
   $('#view-content').innerHTML=`<p class="tree-intro">${u('ragIntro')}</p><form id="rag-form"><label for="rag-query">${u('ragQuery')}</label><div class="rag-query-row"><input id="rag-query" type="search" maxlength="500" required value="${esc(ragQuery)}" placeholder="${u('ragPlaceholder')}"><button class="primary-button" type="submit">${u('ragSubmit')}</button></div></form><p class="muted">${u('ragScope')}</p><div id="rag-results" aria-live="polite">${!result?`<p>${u('ragNoQuery')}</p>`:!result.items.length?`<p class="review-note">${u('ragEmpty')}</p>`:`<div class="section-heading"><h3>${u('ragExtracts')}</h3><button id="rag-save" class="outline-button">${u('ragSave')}</button></div>${result.items.map(item=>`<article class="source-card rag-extract">${settingTag(item.node,language)}<span class="chip">${kindLabel(item.node)}</span><span class="chip">${u(item.reason==='match'?'ragMatch':'ragNeighbor')}</span>${item.node.date?`<time>${esc(item.node.date)}</time>`:''}<h3>${item.node.kind==='event'?`<button class="text-button" data-record="${esc(item.node.id)}">${esc(item.content.title)}</button>`:item.node.kind==='person'?`<button class="text-button" data-person="${esc(item.node.id)}">${esc(item.content.title)}</button>`:esc(item.content.title)}</h3><p>${esc(item.content.text)}</p><p class="review-note">${esc(item.content.note)}</p>${LITERATURE_GENRES.includes(item.node.genre)?`<p class="literature-note">${u('ragLiterature')}</p>`:''}${sourceLinks(item.citations.map(c=>c.id))}</article>`).join('')}${result.paths.length?`<h3>${u('ragPaths')}</h3><ul class="rag-paths">${result.paths.map(p=>`<li><button data-record="${esc(p.from)}">${esc(event(p.from)?.title)}</button> → ${label(p.type)} → <button data-record="${esc(p.to)}">${esc(event(p.to)?.title)}</button>${sourceLinks(p.sourceIds)}</li>`).join('')}</ul>`:''}<h3>${u('ragGroups')}</h3><p>${u('ragGroupNote')}</p><div class="rag-groups">${result.communities.map(c=>`<span class="chip">${u('lane_'+c.lane)} · ${esc(c.decade)} · ${c.nodeIds.length}</span>`).join('')}</div>`}</div>`;
+  if(publicReader || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)){
+    const link=document.createElement('a');
+    link.href=(publicReader?'./':'previews/integrated.html')+'?lang='+language+'&view=connections';
+    link.textContent=t('glPreview')+' →';
+    link.className='outline-button';
+    $('#view-content').prepend(link);
+  }
 }
 function renderTimeline() {
   const horizontal = chronologyOrientation === 'horizontal';
@@ -533,13 +543,14 @@ function renderTree() {
 function renderSources() {
   const f=getFilters();
   sourcesShown=filterSources(data,{...libraryFilters,q:f.q,sort:f.sort},f,language);
-  $('#result-count').textContent=t('libraryResult',{count:sourcesShown.length,total:uniqueSources(data.sources).length});
+  $('#result-count').textContent=t('libraryResult',{count:sourcesShown.length,total:libraryEntries(data.sources).length});
   const genres=[...new Set(data.sources.map(s=>s.genre))].sort((a,b)=>term(bundle,a).localeCompare(term(bundle,b),language));
   const topics=[...new Set(data.sources.flatMap(s=>s.topics || []))].sort((a,b)=>term(bundle,a).localeCompare(term(bundle,b),language));
   const options=(values,chosen,render)=>values.map(value=>`<option value="${esc(value)}" ${chosen===value?'selected':''}>${render(value)}</option>`).join('');
   const topicReview=bundle.ui['materialReview_'+libraryFilters.topic];
   const scoped=['topic','timeline','setting','region','kind','from','to','review'].some(key=>f[key]);
   const editionLinks=s=>{
+    if(literaryEdition(s)) return editionPanel(s,data.sources,{t,esc,compact:true});
     const editions=editionsOf(s,data.sources);
     return `<div class="edition-links"><h4>${u('otherEditions')}</h4>${editions.length ? editions.map(e=>`<a href="${safeURL(e.url)}" target="_blank" rel="noopener noreferrer">${u('lang_'+e.language)} · ${esc(e.title)} ↗</a>`).join('') : `<p>${u('noEditions')}</p>`}${s.translator ? `<p>${u('translatorLabel')} · ${esc(s.translator)}</p>` : ''}${s.translationReviewer ? `<p>${u('translationReviewerLabel')} · ${esc(s.translationReviewer)}</p>` : ''}${(s.verificationUrls || []).map(url=>`<a class="verification-link" href="${safeURL(url)}" target="_blank" rel="noopener noreferrer">${u('editionEvidence')}</a>`).join('')}</div>`;
   };
@@ -551,7 +562,7 @@ function renderSources() {
     <button class="text-button" data-reset-library>${u('resetLibrary')}</button></div>
     ${topicReview ? `<p class="review-note">${esc(topicReview)}</p>` : ''}
     <p class="tree-intro">${u('editorialVsEdition')} ${u('sourceNote')}</p>
-    <div class="sources-list">${sourcesShown.map((s,i)=>`<article class="source-card" data-preview-host><span class="source-number">${u('sources')} ${String(i+1).padStart(2,'0')}</span><div><span class="chip">${label(s.genre)}</span><span class="chip">${u('lang_'+s.language)}</span>${s.published?`<span class="chip">${esc(s.published)}</span>`:''}</div><h3>${esc(s.title)}</h3>${originalTitle(s)}${sourceCredits(s)}${previewControl(s)}<p>${esc(s.publisher)}</p><p class="source-status">${esc(s.access)}</p><p>${esc(s.note)}</p>${LITERATURE_GENRES.includes(s.genre)?`<p class="literature-note">${u('literatureNote')}</p>`:''}<div class="source-topics">${(s.topics || []).map(topic=>`<span class="chip">${label(topic)}</span>`).join('')}</div>${editionLinks(s)}${(s.relatedEventIds || []).length?`<details class="material-events"><summary>${u('relatedRecords')}</summary>${s.relatedEventIds.map(id=>event(id)).filter(Boolean).map(e=>`<button class="person-pill" data-record="${e.id}">${settingTag(e)}${esc(e.title)}</button>`).join('')}</details>`:''}<p>${u('reviewDate',{date:s.reviewedAt || data.meta.reviewedAt})}</p><a class="material-main-link" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${u('openSource')} · ${u('link_'+s.linkKind)}</a><p>${suggestLink(s.id)}</p></article>`).join('') || empty(t('noSourceType'))}</div>`;
+    <div class="sources-list">${sourcesShown.map((s,i)=>`<article class="source-card" data-preview-host><span class="source-number">${u('sources')} ${String(i+1).padStart(2,'0')}</span><div><span class="chip">${label(s.genre)}</span><span class="chip">${u('lang_'+s.language)}</span>${literaryEdition(s)?`<span class="chip">${esc(editionLabel(s,t))}</span>`:''}${s.published?`<span class="chip">${esc(s.published)}</span>`:''}</div><h3>${esc(s.title)}</h3>${originalTitle(s)}${sourceCredits(s)}${previewControl(s)}<p>${esc(s.publisher)}</p><p class="source-status">${esc(s.access)}</p><p>${esc(s.note)}</p>${LITERATURE_GENRES.includes(s.genre)?`<p class="literature-note">${u('literatureNote')}</p>`:''}<div class="source-topics">${(s.topics || []).map(topic=>`<span class="chip">${label(topic)}</span>`).join('')}</div>${editionLinks(s)}${(s.relatedEventIds || []).length?`<details class="material-events"><summary>${u('relatedRecords')}</summary>${s.relatedEventIds.map(id=>event(id)).filter(Boolean).map(e=>`<button class="person-pill" data-record="${e.id}">${settingTag(e)}${esc(e.title)}</button>`).join('')}</details>`:''}<p>${u('reviewDate',{date:s.reviewedAt || data.meta.reviewedAt})}</p><a class="material-main-link" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${u('openSource')} · ${u('link_'+s.linkKind)}</a><p>${suggestLink(s.id)}</p></article>`).join('') || empty(t('noSourceType'))}</div>`;
 }
 function openDialog(content) {
   $('#dialog-content').innerHTML = `<div class="record-content">${content}</div>`;

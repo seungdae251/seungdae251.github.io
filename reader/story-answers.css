@@ -1,0 +1,43 @@
+.sa-answers {
+  --sa-line: #bcc7ba;
+  --sa-ink: #244738;
+  display: grid;
+  gap: 2.2rem;
+  margin-block: 2rem;
+  overflow-wrap: anywhere;
+}
+.sa-answers h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 2vw, 1.55rem); }
+.sa-answers h4 { margin: 0; font-size: 1rem; }
+.sa-answers p { margin: .38rem 0; line-height: 1.65; }
+.sa-answers ul { padding: 0; list-style: none; margin: 0; }
+.sa-answers li { margin: 0; }
+.sa-answers button { font: inherit; color: var(--sa-ink); text-align: start; cursor: pointer; white-space: normal; }
+.sa-topic { background: transparent; border: 0; padding: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .19em; }
+.sa-topic:hover, .sa-cites button:hover { color: #142b20; text-decoration-thickness: 2px; }
+.sa-hub { background: #e7ece2; border-left: 3px solid #4e7057; padding: .68rem 1rem; }
+.sa-hub small, .sa-hub strong { display: block; }
+.sa-hub small, .sa-branch > time, .sa-kind, .sa-joint > span { color: #4c5e50; font-size: .87rem; }
+.sa-answers .sa-branches { margin-inline-start: 1rem; }
+.sa-branches > .sa-branch { position: relative; border-left: 1px solid var(--sa-line); padding: .95rem 0 .95rem 1.35rem; }
+.sa-branch::before { content: ''; position: absolute; top: 1.75rem; left: -1px; width: .9rem; height: 1px; background: var(--sa-line); }
+.sa-branch::after { content: ''; position: absolute; left: .85rem; top: calc(1.75rem - 2px); width: 5px; height: 5px; border-radius: 50%; background: #53755a; }
+.sa-reading, .sa-joint { margin-top: .55rem; }
+.sa-joint { display: flex; gap: .35em .7em; align-items: baseline; flex-wrap: wrap; }
+.sa-cites { margin: .45rem 0 0; }
+.sa-cites summary, .sa-remaining > summary { color: var(--sa-ink); width: fit-content; cursor: pointer; font-size: .9rem; padding: .25rem 0; }
+.sa-remaining > summary { font-weight: 650; padding-block: .65rem; }
+.sa-cites ul { border-left: 2px solid var(--sa-line); padding-inline-start: .7rem; margin: .4rem 0; }
+.sa-cites li + li { margin-top: .4rem; }
+.sa-cites button { background: transparent; border: 0; padding: 0; text-decoration: underline; text-underline-offset: .15em; }
+.sa-cites small { display: block; color: #535d53; }
+.sa-profiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: .65rem 1.2rem; }
+.sa-profiles > li { padding: .75rem .1rem; border-top: 1px solid var(--sa-line); }
+.sa-people > h4 { margin: 1rem 0 .2rem; }
+.sa-person-links > li { padding: .6rem .1rem; border-top: 1px dotted var(--sa-line); }
+.sa-triple { display: flex; align-items: baseline; flex-wrap: wrap; gap: .27em .65em; }
+.sa-verb { color: #536653; }
+@media (max-width: 520px) {
+  .sa-answers .sa-branches { margin-inline-start: .55rem; }
+  .sa-profiles { grid-template-columns: 1fr; }
+  .sa-answers summary, .sa-answers .sa-topic, .sa-cites button { min-height: 28px; }
+}

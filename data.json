@@ -8,7 +8,7 @@
     "usMapReviewedAt": "2026-10-20",
     "authorExpansionReviewedAt": "2026-11-13",
     "villageExpansionReviewedAt": "2026-11-19",
-    "archiveReviewDate": "2026-12-05"
+    "archiveReviewDate": "2026-12-17"
   },
   "sources": [
     {
@@ -665,7 +665,20 @@
       "note": "전쟁과 전후의 상실·기억을 다룬 소설. 출판사 소개를 확인했으며 작품 전체는 미열람이다. 등장인물·장면을 개별 학살 사건의 사실 증거로 사용하지 않는다. 링크 경로의 en은 사이트 경로이며 책의 언어는 베트남어다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "소설",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "editionKind": "print",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "published": "2022",
+      "isbn": "9786041210073",
+      "verificationUrls": [
+        "https://www.nxbtre.com.vn/sach/noi-buon-chien-tranh-146557.html",
+        "https://www.nxbtre.com.vn/tac-gia/bao-ninh-4641/"
+      ],
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "b-sorrow-ko",
@@ -682,15 +695,25 @@
       "url": "https://dl.nanet.go.kr/search/searchInnerDetail.do?controlNo=MONO1201220468",
       "originalTitle": "전쟁의 슬픔",
       "verificationUrls": [
+        "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002943520",
         "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002661115"
       ],
       "linkKind": "catalog",
       "title": "전쟁의 슬픔 — 한국어판",
-      "publisher": "바오 닌 / 국회도서관 서지",
-      "note": "국회도서관 서지와 한국어 재번역 연구에서 원작과의 관계를 확인했다. 2012년 판본을 기록하며 다른 중역·재번역 판본과 구별한다. 본문 및 직접 번역 여부의 판본별 대조는 미완료다.",
+      "publisher": "Bảo Ninh · 아시아",
+      "note": "국회도서관 서지와 번역 연구 초록에 따르면 2012년 아시아에서 출간한 하재홍의 재번역은 베트남어에서 직접 옮겼다. 1994년 최종민의 《정글》, 1999년 박찬규의 《전쟁의 슬픔》과 같은 소설이다. 판본별 본문은 대조하지 않았다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "소설",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-12-17",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "editionKind": "retranslation",
+      "translator": "하재홍",
+      "isbn": "9788994006451",
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
     },
     {
       "id": "b-sorrow-en",
@@ -707,15 +730,25 @@
       "url": "https://www.penguinrandomhouse.com/books/122077/the-sorrow-of-war-by-bao-ninh/",
       "originalTitle": "The Sorrow of War",
       "verificationUrls": [
-        "https://www.nxbtre.com.vn/tac-gia/bao-ninh-4641/"
+        "https://www.nxbtre.com.vn/tac-gia/bao-ninh-4641/",
+        "https://catalog.wake.gov/Record/295134?page=&recordIndex=1&searchId="
       ],
       "linkKind": "publisher",
       "title": "The Sorrow of War — 영어판",
       "publisher": "Bảo Ninh / Penguin Random House 출판사 서지",
-      "note": "영어판 출판사 서지 확인. 2018년은 링크된 페이퍼백 판본 발행일이며 원작·최초 영어 번역 출간일이 아니다. 번역자는 출판사 저자·판본 정보와 추가 대조가 필요하다.",
+      "note": "2018년은 출판사에 표시된 영어 페이퍼백 발행 연도다. 이 ISBN을 포함한 웨이크 카운티 도서관 통합 서지는 Phan Thanh Hao를 번역자, Frank Palmos를 영어 편집자로 명시한다. 해당 판본의 판권면은 대조하지 않았다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "소설",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-12-17",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "editionKind": "paperback",
+      "isbn": "9780525562849",
+      "translator": "Phan Thanh Hao",
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
     },
     {
       "id": "b-shadow-ko",
@@ -736,7 +769,15 @@
       "note": "베트남전쟁과 다낭의 전쟁 경제를 다루는 소설. 링크는 2006년 상권의 서지이며 원작 최초 발행연도와 다르다. 허구 서사와 사건 사료를 구분한다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "소설",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "editionKind": "volume",
+      "creators": [
+        "황석영"
+      ],
+      "workTitle": "무기의 그늘",
+      "evidenceFamily": "work-shadow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "b-shadow-en",
@@ -762,7 +803,15 @@
       "note": "출판사 페이지에 한국어 원작과 번역자 Chun Kyung-ja가 명시되어 있다. 서지·소개까지 확인했으며 영어 본문 전체와 원작의 문장 대조는 하지 않았다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "소설",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "creators": [
+        "황석영"
+      ],
+      "editionKind": "translation",
+      "isbn": "9781609805074",
+      "evidenceFamily": "work-shadow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
     },
     {
       "id": "b-sympathizer-en",
@@ -784,7 +833,17 @@
       "reviewedAt": "2026-10-16",
       "creatorIds": [
         "p-viet-nguyen"
-      ]
+      ],
+      "workId": "work-sympathizer",
+      "editionKind": "hardcover",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "published": "2015-04-07",
+      "isbn": "9780802123459",
+      "evidenceFamily": "work-sympathizer",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "p-dang-dung-vi",
@@ -804,7 +863,20 @@
       "note": "베트남 전쟁기 시와 후대 해설을 연결한 자료. 2008년은 웹 게시일이며 시 창작연도가 아니다. 군 기관지의 기념·서술 맥락을 명시하며 시 본문을 사이트에 복제하지 않는다.",
       "access": "웹 원문 확인 · 링크 제공",
       "type": "시·시집",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "workId": "work-dang-dung",
+      "editionKind": "web",
+      "creators": [
+        "Lê Anh Xuân"
+      ],
+      "workingTitle": "Anh Giải phóng quân",
+      "verificationUrls": [
+        "https://ussh.vnu.edu.vn/vi/news/nhan-vat-su-kien/le-anh-xuan-va-dang-dung-viet-nam-5516.html",
+        "https://sknc.qdnd.vn/nhan-vat/tu-mot-ho-so-nghe-thuat-503026"
+      ],
+      "evidenceFamily": "work-dang-dung",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "p-facing-en",
@@ -823,7 +895,15 @@
       "note": "미국 베트남 참전기념비 앞에서 기억과 상실을 다루는 시. 허가된 온라인 게시처와 출전을 확인했다. 원문 링크만 제공하며 전문·새 번역시를 복제하지 않는다.",
       "access": "웹 원문 확인 · 링크 제공",
       "type": "시·시집",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "workId": "work-facing-it",
+      "editionKind": "web",
+      "creators": [
+        "Yusef Komunyakaa"
+      ],
+      "evidenceFamily": "work-facing-it",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "p-horns-ko",
@@ -843,7 +923,15 @@
       "note": "출판사 소개에 베트남 등지의 기행시 수록이 명시된 한국어 시집. 베트남 관련 문학·기행의 맥락 자료이며, 특정 학살이나 사죄 운동을 직접 다룬 시집이라고 단정하지 않는다. 개별 시 본문은 미열람이다.",
       "access": "서지·소개 확인 · 본문 미열람",
       "type": "시·시집",
-      "reviewedAt": "2026-10-16"
+      "reviewedAt": "2026-10-16",
+      "workId": "work-horns",
+      "editionKind": "print",
+      "creators": [
+        "신경림"
+      ],
+      "evidenceFamily": "work-horns",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
     },
     {
       "id": "b-diary-vi",
@@ -2416,7 +2504,7 @@
       "type": "단편소설집",
       "reviewScope": "publisher-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "b-nguyen-refugees",
+      "evidenceFamily": "work-refugees",
       "translationStatus": "not-checked",
       "checkedAt": "2026-11-13",
       "reviewedAt": "2026-11-13",
@@ -2432,7 +2520,10 @@
       "title": "『The Refugees』 단편소설집 서지",
       "publisher": "Viet Thanh Nguyen / Grove Atlantic",
       "note": "난민·가족·이주를 다루는 단편집이다. 2017-02-07 하드커버와 2018-01-02 페이퍼백을 구분했다. 출판사 소개만 읽었으며 소설 장면은 사건 발생의 증거가 아니다.",
-      "access": "출판사 서지·소개 확인 · 책 본문 미열람"
+      "access": "출판사 서지·소개 확인 · 책 본문 미열람",
+      "workId": "work-refugees",
+      "editionKind": "hardcover",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "b-vuong-earth",
@@ -2449,7 +2540,7 @@
       "type": "소설",
       "reviewScope": "publisher-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "b-vuong-earth",
+      "evidenceFamily": "work-vuong-earth",
       "translationStatus": "not-checked",
       "checkedAt": "2026-11-13",
       "reviewedAt": "2026-11-13",
@@ -2465,7 +2556,10 @@
       "title": "『On Earth We're Briefly Gorgeous』 영어 소설 서지",
       "publisher": "Ocean Vuong / Penguin Books · Penguin Random House Library Marketing",
       "note": "가족·이주·전쟁의 후유증을 다루는 소설의 출판사 서지다. 링크된 2019년 전자책 판본을 식별하며 자전적 요소가 있어도 역사적 사건의 증언 자료로 바꾸지 않는다.",
-      "access": "출판사 서지·소개 확인 · 책 본문 미열람"
+      "access": "출판사 서지·소개 확인 · 책 본문 미열람",
+      "workId": "work-vuong-earth",
+      "editionKind": "ebook",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "b-vuong-night",
@@ -2482,7 +2576,7 @@
       "type": "시·시집",
       "reviewScope": "publisher-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "b-vuong-night",
+      "evidenceFamily": "work-vuong-night",
       "translationStatus": "not-checked",
       "checkedAt": "2026-11-13",
       "reviewedAt": "2026-11-13",
@@ -2500,7 +2594,10 @@
       "title": "『Night Sky with Exit Wounds』 시집 서지",
       "publisher": "Ocean Vuong / Copper Canyon Press",
       "note": "가족·기억·전쟁을 다루는 영어 시집. 출판사 소개와 ISBN을 확인하고 시 전문은 저장하지 않았다. 2016년은 도서관의 발행 연도이며 개별 사건의 사실 증거로 사용하지 않는다.",
-      "access": "출판사 서지·소개 확인 · 책 본문 미열람"
+      "access": "출판사 서지·소개 확인 · 책 본문 미열람",
+      "workId": "work-vuong-night",
+      "editionKind": "print",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "b-kim-ru-fr",
@@ -2517,7 +2614,7 @@
       "type": "소설",
       "reviewScope": "indexed-catalog-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "b-kim-ru-fr",
+      "evidenceFamily": "work-kim-ru",
       "translationStatus": "not-checked",
       "checkedAt": "2026-11-13",
       "reviewedAt": "2026-11-13",
@@ -2534,7 +2631,9 @@
       "title": "『Ru』 프랑스어판 도서관 서지",
       "publisher": "Kim Thúy / Liana Levi · Institut français du Vietnam",
       "note": "IFV 도서관 검색 색인의 프랑스어·2009년 파리 Liana Levi 판본을 확인했다. 직접 열람은 실패했다. 몬트리올 초판과 같은 판본이라고 단정하지 않으며 프랑스어 창작과 영어 번역을 구분한다.",
-      "access": "도서관 검색 색인 서지 확인 · 직접 열람 실패 · 본문 미열람"
+      "access": "도서관 검색 색인 서지 확인 · 직접 열람 실패 · 본문 미열람",
+      "editionKind": "print",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "b-kim-ru-en",
@@ -2551,7 +2650,7 @@
       "type": "소설",
       "reviewScope": "indexed-publisher-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "b-kim-ru-en",
+      "evidenceFamily": "work-kim-ru",
       "translationStatus": "verified",
       "checkedAt": "2026-11-13",
       "reviewedAt": "2026-11-13",
@@ -2574,7 +2673,9 @@
       "title": "『Ru』 영어 번역판 서지",
       "publisher": "Kim Thúy / Vintage Canada · Penguin Random House Canada",
       "note": "출판사 색인과 번역자 페이지에서 Sheila Fischman의 영어 번역을 확인했다. 날짜는 2015년 페이퍼백이며 원작·최초 영어판 날짜가 아니다. 페이지 직접 본문 로드는 제한됐고 책은 읽지 않았다.",
-      "access": "출판사 검색 색인 서지 확인 · 직접 본문 로드 제한 · 책 미열람"
+      "access": "출판사 검색 색인 서지 확인 · 직접 본문 로드 제한 · 책 미열람",
+      "editionKind": "translation",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "a-park-relations",
@@ -5506,7 +5607,7 @@
           "type": "image",
           "rights": "approved",
           "reviewedAt": "2026-12-05",
-          "src": "./media/tonkin-resolution.jpg",
+          "src": "/media/tonkin-resolution.jpg",
           "width": 500,
           "height": 751,
           "sourceUrl": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution",
@@ -5744,7 +5845,7 @@
           "type": "image",
           "rights": "approved",
           "reviewedAt": "2026-12-05",
-          "src": "./media/son-my-register.jpg",
+          "src": "/media/son-my-register.jpg",
           "width": 960,
           "height": 720,
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Lai_Massacre_504_Victims.jpg",
@@ -6152,7 +6253,7 @@
         {
           "type": "image",
           "rights": "approved",
-          "src": "./media/son-my-monument.jpg",
+          "src": "/media/son-my-monument.jpg",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_of_the_My_Lai_Massacre_(2).jpg",
           "width": 960,
           "height": 540,
@@ -6405,7 +6506,7 @@
           "rights": "approved",
           "width": 960,
           "height": 720,
-          "src": "./media/binh-hoa-memorial.jpg",
+          "src": "/media/binh-hoa-memorial.jpg",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_of_Binh_Hoa_massacre.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "licenseName": "CC BY-SA 3.0",
@@ -16142,7 +16243,7 @@
       "linkKind": "catalog",
       "reviewScope": "indexed-catalog-metadata",
       "collectionStatus": "metadata-only-text-unread",
-      "evidenceFamily": "lake-of-the-woods-1994",
+      "evidenceFamily": "work-lake-woods",
       "published": "1994",
       "dateRole": "first-edition-publication",
       "creators": [
@@ -16162,7 +16263,10 @@
       "title": "팀 오브라이언의 소설 《In the Lake of the Woods》",
       "publisher": "팀 오브라이언 · 호턴 미플린/시모어 로런스 · 아일랜드 국립도서관 소장본",
       "access": "1994년판 도서관 서지의 검색 색인과 저자의 1995년 연설 인용문 확인",
-      "note": "팀 오브라이언은 1995년 수상 연설에서 미라이 사건을 소설의 중심 소재로 삼았다고 밝혔다. 1994년 영어 초판의 서지를 확인했다. 소설 전체와 번역판은 검토하지 않았다."
+      "note": "팀 오브라이언은 1995년 수상 연설에서 미라이 사건을 소설의 중심 소재로 삼았다고 밝혔다. 1994년 영어 초판의 서지를 확인했다. 소설 전체와 번역판은 검토하지 않았다.",
+      "workId": "work-lake-woods",
+      "editionKind": "first",
+      "editionCheckedAt": "2026-12-17"
     },
     {
       "id": "role-binh-an-heritage",
@@ -16318,6 +16422,1465 @@
       "publisher": "Zing.vn (현 Znews)",
       "access": "현지 취재 기사와 생존자 사진 설명 확인",
       "note": "부이티르엄은 피신하던 중 다쳤던 기억을, 어머니 응우옌티항은 딸이 오랫동안 겪은 고통을 들려준다. 2016년 르엄의 인물 사진에는 쯔엉커이가 촬영자로 명시돼 있다."
+    },
+    {
+      "id": "study-arc-packard",
+      "originalTitle": "113. Memorandum From the Deputy Secretary of Defense (Packard) to President Nixon",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v06/d113",
+      "language": "en",
+      "genre": "public",
+      "type": "외교 사료",
+      "linkKind": "archive",
+      "published": "1969-09-04",
+      "dateRole": "document-date",
+      "providerId": "state",
+      "creators": [
+        "David Packard"
+      ],
+      "evidenceFamily": "nixon-nsc-packard-my-lai",
+      "reviewScope": "document-transcription",
+      "relatedEventIds": [
+        "e-mylai"
+      ],
+      "topics": [
+        "civilian",
+        "justice",
+        "media"
+      ],
+      "locator": "FRUS 1969–1976, vol. VI, doc. 113, pp. 356–357, notes 1–3 · Nixon Presidential Materials, NSC Files, Box 118",
+      "title": "미라이 기소를 앞두고 패커드가 닉슨에게 보고한 내용",
+      "publisher": "미국 국무부 역사가실 · 미국 외교문서집(FRUS)",
+      "access": "1969년 9월 4일자 메모 전사와 출전 주석 확인. 별첨은 문서집에 미수록.",
+      "note": "패커드는 미 육군 본부가 1969년 3월에 사건을 알게 됐다고 설명하고, 장교의 전역 전에 서둘러 기소하려는 이유와 언론 보도가 파리 회담에 미칠 영향을 적었다. 조사 중에 작성된 문서여서 피해 규모와 책임에 관한 판단은 잠정적이다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "web-reviewed-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-arc-rolling-thunder",
+      "originalTitle": "157. Memorandum From William N. Morell, Jr., of the Central Intelligence Agency to the Presidentʼs Special Assistant (Rostow)",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v04/d157",
+      "language": "en",
+      "genre": "public",
+      "type": "외교 사료",
+      "linkKind": "archive",
+      "published": "1966-06-15",
+      "dateRole": "document-date",
+      "providerId": "state",
+      "creators": [
+        "William N. Morell, Jr.",
+        "Central Intelligence Agency",
+        "Defense Intelligence Agency"
+      ],
+      "evidenceFamily": "cia-dia-rolling-thunder-1965",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-rolling"
+      ],
+      "topics": [
+        "civilian",
+        "war"
+      ],
+      "locator": "FRUS 1964–1968, vol. IV, doc. 157, para. 2, attachment pp. 430–431, table “Estimated Casualties Resulting from Rolling Thunder”, notes 2–3",
+      "title": "롤링선더 북폭의 민간인 피해를 미 정보기관은 어떻게 추산했나",
+      "publisher": "미국 국무부 역사가실 · 미국 외교문서집(FRUS)",
+      "access": "1966년 6월 15일자 메모와 6월 1일자 합동 정보보고서 중 사상자 표와 주석 확인.",
+      "note": "CIA와 국방정보국은 1965년 3월 2일부터 연말까지 북베트남에서 발생한 군인과 민간인 사상자를 구분하고 고정 표적 공격과 무장정찰의 피해를 나눠 추정했다. 불완전한 표본에 기초한 사망·부상 합계이므로 사망자 명부나 개별 학살의 피해 수로 쓸 수 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-arc-house-thompson",
+      "originalTitle": "Investigation of the My Lai Incident: Report of the Armed Services Investigating Subcommittee of the Committee on Armed Services, House of Representatives",
+      "url": "https://tile.loc.gov/storage-services/service/ll/llmlp/MyLaiReport/MyLaiReport.pdf#page=24",
+      "language": "en",
+      "genre": "public",
+      "type": "공공기관 자료",
+      "linkKind": "report",
+      "published": "1970-07-15",
+      "creators": [
+        "U.S. House of Representatives, Committee on Armed Services, Armed Services Investigating Subcommittee"
+      ],
+      "evidenceFamily": "house-armed-services-my-lai",
+      "reviewScope": "selected-pages",
+      "relatedEventIds": [
+        "e-mylai"
+      ],
+      "topics": [
+        "civilian",
+        "justice"
+      ],
+      "locator": "91st Congress, 2nd Session, H. Res. 105, printed p. 21, “Report of WO Thompson”",
+      "title": "미라이 헬기 조종사 톰프슨의 첫 보고를 미 하원은 어떻게 검토했나",
+      "publisher": "미국 하원 군사위원회 조사소위원회 · 미국 의회도서관 소장",
+      "access": "1970년 7월 15일자 보고서 표제지와 인쇄 21쪽의 증언 발췌문 확인.",
+      "note": "소위원회에 따르면 톰프슨은 기지로 돌아와 중대장에게 민간인 피해를 보고했다고 증언했다. 당시 보고 내용을 적은 메모가 없고 관계자들의 기억도 엇갈렸다. 하원 보고서를 읽을 때는 증언에서 확인되는 보고 사실과 불확실한 전달 내용을 구분해야 한다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-arc-son-thang-usmc",
+      "originalTitle": "U.S. Marines in Vietnam: Vietnamization and Redeployment, 1970–1971",
+      "url": "https://www.usmcu.edu/Portals/218/US%20Marines%20In%20Vietnam%20Vietmanization%20and%20Redeployment%201970-1971%20PCN%2019000309600.pdf#page=362",
+      "language": "en",
+      "genre": "public",
+      "type": "공공기관 자료",
+      "linkKind": "archive",
+      "published": "1986",
+      "creators": [
+        "Graham A. Cosmas",
+        "Terrence P. Murray"
+      ],
+      "evidenceFamily": "usmc-cosmas-murray-1986",
+      "reviewScope": "selected-pages",
+      "relatedEventIds": [
+        "e-son-thang"
+      ],
+      "topics": [
+        "civilian",
+        "war",
+        "justice"
+      ],
+      "locator": "“Morale and Discipline”, pp. 344–347, “Atrocities, Rules of Engagement, and Personal Response”, notes 2–11",
+      "title": "선탕에서 순찰대의 첫 전투 보고를 뒤집은 주민들의 제보",
+      "publisher": "미 해병대 사령부 역사박물관부 · 해병대대학 소장",
+      "access": "1986년판 표제지와 인쇄 344~347쪽의 선탕 사건 및 군사재판 경위 확인.",
+      "note": "미 해병대 공식 전사는 1970년 2월 19일 순찰대가 여성과 어린이를 살해한 뒤 교전을 보고했고, 이튿날 주민 제보를 받은 다른 순찰대가 시신을 발견했다고 기록한다. 3월 예비조사와 5월 재판 회부도 서술한다. 해병대가 나중에 편찬한 전사로, 주민의 직접 진술이나 재판 원기록을 대신할 수 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-arc-tu-koster",
+      "originalTitle": "02-4209 -- Tu v. Major General Koster -- 04/16/2004",
+      "url": "https://ca10.washburnlaw.edu/cases/2004/04/02-4209.htm",
+      "language": "en",
+      "genre": "legal",
+      "type": "판결 자료",
+      "linkKind": "document",
+      "published": "2004-04-16",
+      "creators": [
+        "United States Court of Appeals for the Tenth Circuit"
+      ],
+      "evidenceFamily": "ca10-tu-koster-02-4209",
+      "reviewScope": "document-transcription",
+      "relatedEventIds": [
+        "e-mylai"
+      ],
+      "topics": [
+        "civilian",
+        "justice"
+      ],
+      "locator": "No. 02-4209, 364 F.3d 1196 (10th Cir. 2004), FACTS, § 3, disposition after § 4",
+      "title": "선미 주민들이 미국에서 제기한 민사소송과 제소 기한",
+      "publisher": "미국 연방 제10순회항소법원 · 워시번대 로스쿨 판례 아카이브",
+      "access": "2004년 4월 16일 판결 전사본에서 사건 경위와 시효 판단, 결론을 확인하고 판례집 번호 대조.",
+      "note": "선미 주민들은 2000년 10월 12일 자신들과 미라이 희생자·생존자를 대표해 소송을 제기했다. 항소법원은 제소 기한이 지났다는 이유로 소송을 종결한 원심을 유지했다. 이 판단은 민사 청구의 시효에 관한 것이며 학살의 사실관계나 개별 피고의 형사책임을 가린 판결이 아니다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "web-reviewed-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-arc-colburn-interview",
+      "originalTitle": "Interview: Larry Colburn / Why My Lai, Hugh Thompson Matter",
+      "url": "https://historynet.com/interview-larry-colburn-why-my-lai-hugh-thompson-matter/",
+      "language": "en",
+      "genre": "testimony",
+      "type": "증언",
+      "linkKind": "article",
+      "published": "2011-02-07",
+      "creators": [
+        "Vietnam Magazine"
+      ],
+      "evidenceFamily": "colburn-vietnam-magazine-2011",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-mylai",
+        "e-sonmy-reunion-1998",
+        "e-sonmy-reunion-2008"
+      ],
+      "topics": [
+        "civilian",
+        "memory",
+        "war-remembrance"
+      ],
+      "locator": "Interview, return visits and photograph caption · “You saw him again in 2008?”",
+      "title": "미라이 구조와 선미 재회를 돌아본 헬기 승무원 래리 콜번",
+      "publisher": "베트남 매거진 · 히스토리넷",
+      "access": "2011년 2월 7일자 인터뷰의 구조·재방문 문답과 사진 설명을 미국 해군사관학교 수록 사본과 대조.",
+      "note": "콜번은 구조한 아이와 2001년에 만났고 2008년에는 그의 가족도 만났다고 회고했다. 투오이쩨의 2009년 기사 2절은 버스에서 도바를 만난 때를 1998년 3월로 적는다. 영문 사진 설명의 이름도 ‘Do Hoa’로 다르다. 두 기록만으로 같은 만남을 가리키는지 단정하거나 이름을 통합할 수 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-hes",
+      "originalTitle": "The Dynamics of Violence in Vietnam: An Analysis of the Hamlet Evaluation System (HES)",
+      "doi": "10.1177/0022343309102656",
+      "url": "https://doi.org/10.1177/0022343309102656",
+      "verificationUrls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/0022343309102656"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2009-05",
+      "creators": [
+        "Stathis N Kalyvas",
+        "Matthew Adam Kocher"
+      ],
+      "evidenceFamily": "study-hes",
+      "reviewScope": "selected-pages",
+      "relatedEventIds": [],
+      "topics": [
+        "civilian",
+        "war"
+      ],
+      "locator": "p. 335 · Abstract & Introduction",
+      "title": "남베트남 마을 평가 자료로 본 민간인 폭력",
+      "publisher": "Journal of Peace Research 46(3), 335–355",
+      "access": "논문 첫 쪽의 초록과 도입부 확인",
+      "note": "두 연구자는 미 국방부의 마을 평가 체계(HES)를 이용해 지역 통제 정도에 따라 민간인에 대한 폭력이 어떻게 달랐는지 분석했다. 이 자료의 분류만으로 특정 학살의 가해자를 가릴 수는 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-bombing",
+      "originalTitle": "Aerial Bombing and Counterinsurgency in the Vietnam War",
+      "doi": "10.1111/j.1540-5907.2010.00498.x",
+      "url": "https://doi.org/10.1111/j.1540-5907.2010.00498.x",
+      "verificationUrls": [
+        "https://stathiskalyvas.com/wp-content/uploads/2016/01/kpk_ajps.pdf"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2011-04",
+      "creators": [
+        "Matthew Adam Kocher",
+        "Thomas B. Pepinsky",
+        "Stathis N. Kalyvas"
+      ],
+      "evidenceFamily": "study-bombing",
+      "reviewScope": "selected-pages",
+      "relatedEventIds": [],
+      "topics": [
+        "civilian",
+        "war"
+      ],
+      "locator": "p. 201 · Abstract & Introduction",
+      "citationSourceIds": [
+        "study-en-hes"
+      ],
+      "title": "민간인 거주지 폭격 뒤 마을 통제권은 어떻게 달라졌나",
+      "publisher": "American Journal of Political Science 55(2), 201–218",
+      "access": "저자 공개본의 초록·서론과 등록 참고문헌 확인",
+      "note": "남베트남의 마을별 자료를 여러 시점에 걸쳐 비교한 논문이다. 저자들은 민간인 거주지 폭격 뒤 남베트남민족해방전선 쪽으로 통제권이 기울었다고 보고한다. 연구가 측정한 것은 지역 통제이며 개별 주민의 생각이나 희생자 수는 알 수 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-oliver",
+      "originalTitle": "Atrocity, Authenticity and American Exceptionalism: (Ir)rationalising the Massacre at My Lai",
+      "doi": "10.1017/s0021875803007102",
+      "url": "https://doi.org/10.1017/s0021875803007102",
+      "verificationUrls": [
+        "https://www.cambridge.org/core/journals/journal-of-american-studies/article/abs/atrocity-authenticity-and-american-exceptionalism-irrationalising-the-massacre-at-my-lai/90011B2DAC46895AF1C86B9021209258"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2003-08",
+      "creators": [
+        "Kendrick Oliver"
+      ],
+      "evidenceFamily": "study-oliver",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-mylai"
+      ],
+      "topics": [
+        "civilian",
+        "memory",
+        "war"
+      ],
+      "locator": "pp. 247–268 · Extract",
+      "title": "미라이 학살을 해석하는 미국 예외주의의 시선",
+      "publisher": "Journal of American Studies 37(2), 247–268",
+      "access": "출판사 공개 발췌문과 서지 확인 · 전문 미열람",
+      "note": "올리버는 찰리 중대의 선미 진입과 미라이 4에서 벌어진 일을 서두에 놓고 미국 사회가 학살을 어떻게 설명했는지 묻는다. 공개 발췌문만으로 논문 전체의 결론을 추정하지 않았다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-framing",
+      "originalTitle": "American Atrocity Revisited: National Identity, Cascading Frames, and the My Lai Massacre",
+      "doi": "10.1080/10584609.2014.944323",
+      "url": "https://doi.org/10.1080/10584609.2014.944323",
+      "verificationUrls": [
+        "https://www.tandfonline.com/doi/abs/10.1080/10584609.2014.944323"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2015",
+      "creators": [
+        "Charles M. Rowling",
+        "Penelope Sheets",
+        "Timothy M. Jones"
+      ],
+      "evidenceFamily": "study-framing",
+      "reviewScope": "indexed-excerpt",
+      "relatedEventIds": [
+        "e-mylai",
+        "e-us-hersh-dispatch"
+      ],
+      "topics": [
+        "civilian",
+        "media",
+        "memory"
+      ],
+      "locator": "32(2) · Abstract · pp. 310–330",
+      "title": "미라이 학살을 보도한 미국 언론과 정치권의 언어",
+      "publisher": "Political Communication 32(2), 310–330",
+      "access": "학술지의 색인된 초록 일부와 서지 확인 · 전문 미열람",
+      "note": "미국 정치권과 언론이 학살의 책임을 설명한 방식을 연구한다. 사건이 알려진 뒤의 담론을 살피는 자료여서 현장 증언과 구분해 읽어야 한다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-cookman",
+      "originalTitle": "An American Atrocity: The My Lai Massacre Concretized in a Victim's Face",
+      "doi": "10.2307/25094784",
+      "url": "https://doi.org/10.2307/25094784",
+      "verificationUrls": [
+        "https://academic.oup.com/jah/article-abstract/94/1/154/843037"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2007-06",
+      "creators": [
+        "Claude Cookman"
+      ],
+      "evidenceFamily": "study-cookman",
+      "reviewScope": "indexed-excerpt",
+      "relatedEventIds": [
+        "e-mylai",
+        "e-us-mylai-photos"
+      ],
+      "topics": [
+        "civilian",
+        "photo-history",
+        "media"
+      ],
+      "locator": "94(1) · pp. 154–162 · Extract",
+      "title": "미라이 학살을 알린 한 장의 사진을 읽는 법",
+      "publisher": "Journal of American History 94(1), 154–162",
+      "access": "학술지 색인의 서지와 도입부 일부 확인 · 전문·사진 미수록",
+      "note": "쿡먼의 사진사 연구는 미라이 학살의 기록에서 피해자의 얼굴이 어떤 의미를 갖는지 질문한다. 촬영과 보도의 맥락을 더 조사할 때 참고할 수 있다. 이 서지만으로 사진 속 인물의 신원을 판단하지 않는다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-en-cohesion",
+      "originalTitle": "Deviant Cohesion and Unauthorized Atrocities: Evidence from the American War in Vietnam",
+      "doi": "10.1017/s1537592724000963",
+      "url": "https://doi.org/10.1017/s1537592724000963",
+      "verificationUrls": [
+        "https://www.cambridge.org/core/journals/perspectives-on-politics/article/deviant-cohesion-and-unauthorized-atrocities-evidence-from-the-american-war-in-vietnam/23052FFD27ADCACD88D97FB85E5FF98C"
+      ],
+      "language": "en",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "published": "2025-03",
+      "creators": [
+        "Marek Brzezinski"
+      ],
+      "evidenceFamily": "study-cohesion",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-mylai"
+      ],
+      "topics": [
+        "war",
+        "civilian"
+      ],
+      "locator": "pp. 213–233 · Abstract, introduction, Vietnam War Crimes Working Group",
+      "title": "부대의 결속과 규율은 가혹행위에 어떤 영향을 미쳤나",
+      "publisher": "Perspectives on Politics 23(1), 213–233",
+      "access": "초록·서론과 전쟁범죄 조사 자료를 논한 대목 확인",
+      "note": "기록과 참전군인 설문을 결합해 미군의 시신 훼손과 부대 내 규율의 관계를 분석한다. 미라이 사건이 고립된 사례였는지에 관한 논쟁을 소개하지만, 연구가 측정한 행위와 민간인 살해는 구분해야 한다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "language": "ko",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "reviewScope": "abstract-only",
+      "collectionStatus": "abstract-reviewed-full-text-unread",
+      "id": "study-ko-shim-pacification",
+      "originalTitle": "베트남 전쟁 시 한국군에 의한 민간인 피해 문제에 대한 小考 -주월한국군의 대반란전 수행에 대한 미군의 평가를 중심으로-",
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003083078",
+      "published": "2024-05",
+      "pages": "1–30",
+      "creators": [
+        "심호섭"
+      ],
+      "evidenceFamily": "shim-pacification-2024",
+      "relatedEventIds": [
+        "e-phong"
+      ],
+      "topics": [
+        "war",
+        "civilian",
+        "rok-deployment-operations"
+      ],
+      "doi": "10.16957/sa..112.202405.1",
+      "locator": "史叢(사총) 112, 1–30쪽 · 초록, 참고문헌 7–9 (NARA RG 472, Container 32)",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "미군은 한국군의 작전과 민간인 피해를 어떻게 평가했나",
+      "publisher": "심호섭 · 고려대학교 역사연구소, 史叢(사총) 112, 1–30쪽",
+      "access": "KCI 서지·초록·참고문헌 7–9 확인 · 논문 전문과 미군 문건 원본 미열람 · DOI는 KCI에서만 확인",
+      "note": "심호섭은 한미 군 자료와 참전자 증언을 비교해 학살의 조직성을 판단하기 어렵다고 본다. 참고문헌 9번은 퐁니 사건 당일인 1968년 2월 12일을 다룬 미군 감찰 문건의 소장 위치를 알려 준다. 저자의 전반적 평가를 개별 사건에 대한 판정으로 확대할 수 없다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "language": "ko",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "reviewScope": "abstract-only",
+      "collectionStatus": "abstract-reviewed-full-text-unread",
+      "id": "study-ko-lee-conflict-laws",
+      "originalTitle": "주월한국군 피해 베트남인의 국가배상소송과 저촉법 - 체계제법, 시제법, 국제사법 -",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002979810",
+      "published": "2023",
+      "pages": "267–338",
+      "creators": [
+        "이종혁"
+      ],
+      "evidenceFamily": "lee-conflict-laws-2023",
+      "relatedEventIds": [
+        "e-first"
+      ],
+      "topics": [
+        "civilian",
+        "justice"
+      ],
+      "doi": "10.38131/kpilj.2023.6.29.1.267",
+      "locator": "국제사법연구 29(1), 267–338쪽 · 국문 초록 1–4단락, 영문 초록 첫 단락 (2020가단5110659)",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "퐁니 사건 1심에서 어느 나라의 법을 적용해야 했나",
+      "publisher": "이종혁 · 한국국제사법학회, 국제사법연구 29(1), 267–338쪽",
+      "access": "KCI 서지와 초록 확인 · 논문 전문 미열람",
+      "note": "이종혁은 2023년 2월 7일 1심 판결을 검토하며 군사 약정이 개인의 청구를 가로막지 않는다는 해석을 제시한다. 준거법을 정한 법원의 논리와 소멸시효 처리에는 이견을 제기한다. 이 글은 판결에 대한 학술적 논평이다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "language": "ko",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "reviewScope": "abstract-only",
+      "collectionStatus": "abstract-reviewed-full-text-unread",
+      "id": "study-ko-yoon-tribunal",
+      "originalTitle": "한국의 ‘미안해요 베트남’ 운동과 ‘베트남전 시민평화법정’",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002432485",
+      "published": "2018",
+      "pages": "153–193",
+      "creators": [
+        "윤충로"
+      ],
+      "creatorIds": [
+        "p-yoon"
+      ],
+      "evidenceFamily": "yoon-tribunal-2018",
+      "relatedEventIds": [
+        "e-tribunal"
+      ],
+      "topics": [
+        "civilian",
+        "justice",
+        "memory",
+        "sorry"
+      ],
+      "doi": "10.37743/SAH.120.5",
+      "locator": "사회와역사 120, 153–193쪽 · 국문 초록, 시민평화법정의 세 주체에 관한 대목",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "‘미안해요 베트남’ 운동과 시민평화법정의 세 목소리",
+      "publisher": "윤충로 · 한국사회사학회, 사회와역사 120, 153–193쪽",
+      "access": "KCI 서지와 초록 확인 · 논문 전문 미열람",
+      "note": "윤충로는 한국 시민운동과 베트남 생존자의 연대 과정을 따라가며 시민평화법정의 원고 측 대변인, 피고 측 대변인, 생존자 증인이 각각 어떻게 말했는지 분석한다. 법정의 역할을 해석한 연구로, 발언의 정확한 문구는 당시 기록과 대조해야 한다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "language": "ko",
+      "genre": "academic",
+      "type": "학술논문",
+      "linkKind": "journal",
+      "reviewScope": "abstract-only",
+      "collectionStatus": "abstract-reviewed-full-text-unread",
+      "id": "study-ko-yoon-memorials",
+      "originalTitle": "한국의 베트남전쟁 기념과 기억의 정치",
+      "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001456624",
+      "published": "2010",
+      "pages": "149–180",
+      "creators": [
+        "윤충로"
+      ],
+      "creatorIds": [
+        "p-yoon"
+      ],
+      "evidenceFamily": "yoon-memorials-2010",
+      "relatedEventIds": [
+        "e-ha"
+      ],
+      "topics": [
+        "civilian",
+        "memory",
+        "war-remembrance"
+      ],
+      "locator": "사회와역사 86, 149–180쪽 · 국문 초록의 기념물 세 사례 · UCI G704-000024.2010..86.006",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "하미 위령비와 두 기념공간은 전쟁을 어떻게 다르게 기억하나",
+      "publisher": "윤충로 · 한국사회사학회, 사회와역사 86, 149–180쪽",
+      "access": "KCI 서지와 초록 확인 · 논문 전문 미열람",
+      "note": "하미 마을 위령비, 푸옌성 한·베평화공원, 강원도 베트남참전용사만남의장을 비교한다. 건립 주체와 기념 방식에 따라 전쟁 기억이 달라지는 과정을 읽을 수 있다. 하미 학살 당시의 피해 규모를 추정할 근거로는 쓸 수 없다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "language": "ko",
+      "genre": "public",
+      "type": "단체 자료",
+      "linkKind": "document",
+      "reviewScope": "web-text",
+      "collectionStatus": "web-reviewed-no-copy",
+      "id": "study-ko-minbyun-disclosure",
+      "originalTitle": "[베트남전 민간인학살 TF][성명] 국정원은 베트남전 민간인학살 정보에 대한 비공개 재처분을 직권취소하라",
+      "url": "https://www.minbyun.or.kr/?p=41550",
+      "published": "2018-12-28",
+      "creators": [
+        "민주사회를 위한 변호사모임 베트남전 민간인학살 TF"
+      ],
+      "evidenceFamily": "minbyun-phong-disclosure-2018",
+      "relatedEventIds": [
+        "e-phong"
+      ],
+      "topics": [
+        "civilian",
+        "justice"
+      ],
+      "locator": "성명 본문 첫 두 단락 및 2018년 12월 21일 비공개 재처분 대목",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "퐁니·퐁넛 조사 기록 중 공개를 요구한 것은 무엇이었나",
+      "publisher": "민주사회를 위한 변호사모임 · 베트남전 민간인학살 TF",
+      "access": "성명 본문 확인 · 정보공개 대상 기록과 소송 판결문 미열람",
+      "note": "민변은 1969년 중앙정보부가 소대장 세 명을 조사하며 작성한 신문조서 등의 목록을 청구했다고 밝혔다. 2018년 12월 국정원의 재차 비공개 결정에 이의를 제기한 청구인 측 성명이다. 조서의 내용은 확인할 수 없다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "language": "ko",
+      "genre": "public",
+      "type": "단체 자료",
+      "linkKind": "document",
+      "reviewScope": "web-text",
+      "collectionStatus": "web-reviewed-no-copy",
+      "id": "study-ko-hamy-application-2022",
+      "originalTitle": "베트남전 민간인학살 피해자 진실화해위원회 진실규명 신청",
+      "url": "https://peoplepower21.org/peace/1880774",
+      "published": "2022-04-25",
+      "creators": [
+        "참여연대 평화군축센터"
+      ],
+      "evidenceFamily": "ha-my-coalition-application-2022",
+      "relatedEventIds": [
+        "e-ha"
+      ],
+      "topics": [
+        "civilian",
+        "justice",
+        "memory"
+      ],
+      "locator": "2022년 4월 25일 기자회견 개요, 하미 피해생존자 화상 발언, 공동 기자회견문 첫 단락",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "translationStatus": "not-checked",
+      "title": "2022년 하미 생존자와 유가족 다섯 명이 요구한 조사",
+      "publisher": "참여연대 평화군축센터",
+      "access": "기자회견문 및 영상 발언의 수록 문구 확인 · 신청서 원본과 영상 미열람",
+      "note": "기자회견문은 하미 피해자와 유가족 다섯 명이 한국 진실화해위원회에 진실규명을 신청한 경위를 담고 있다. 응우옌티탄(하미)은 화상으로 조사 필요성을 호소했다. 신청인의 요구를 기록한 자료이며 위원회의 판단은 별도로 확인해야 한다.",
+      "reviewBatch": "2026-12-17"
+    },
+    {
+      "id": "study-vi-binh-an-canh-buom",
+      "originalTitle": "50 năm vụ thảm sát Bình An",
+      "url": "https://baogialai.com.vn/50-nam-vu-tham-sat-binh-an-post508065.html",
+      "language": "vi",
+      "genre": "news",
+      "type": "기사",
+      "linkKind": "article",
+      "published": "2016-02-23",
+      "creators": [
+        "Nguyễn Muội"
+      ],
+      "evidenceFamily": "nguyen-tan-lan-binh-an",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-binh-an-series",
+        "e-binh-an-go-dai"
+      ],
+      "topics": [
+        "civilian",
+        "memory"
+      ],
+      "locator": "Tháng 2 tang thương · Nguyễn Tấn Lân · Cạnh Buồm · Gò Dài",
+      "title": "빈안 생존자가 기억한 까인부옴 논과 고자이의 구분",
+      "publisher": "빈딘 신문 · 자라이 신문 보관본",
+      "access": "기사 중 ‘Tháng 2 tang thương’의 인터뷰와 사건별 설명 확인",
+      "note": "응우옌떤런(빈안)은 한국군이 가족을 방공호에서 데리고 나와 까인부옴 논에 모이게 했다고 회고한다. 기자는 이곳과 1966년 2월 26일의 고자이를 구분한다. 기사가 제시한 연속 사건의 시작일은 2월 2일로, 재단 증언에 따른 아카이브의 1월 23일과 다르다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-vi-tuoitre-survivor-requests",
+      "originalTitle": "Nhiệm vụ cuối cùng: Sống để kể lại",
+      "url": "https://tuoitre.vn/nhiem-vu-cuoi-cung-song-de-ke-lai-1172214.htm",
+      "language": "vi",
+      "genre": "news",
+      "type": "기사",
+      "linkKind": "article",
+      "published": "2016-09-16",
+      "creators": [
+        "Nhóm PV"
+      ],
+      "evidenceFamily": "nguyen-tan-lan-binh-an",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-binh-an-series",
+        "e-duy-trinh",
+        "e-ha"
+      ],
+      "topics": [
+        "civilian",
+        "memory",
+        "justice"
+      ],
+      "locator": "Đoàn Đức · Kiến nghị của người sống sót",
+      "title": "살아남은 사람들이 증언을 이어 가는 이유",
+      "publisher": "뚜오이째",
+      "access": "주이찐·하미의 회고와 ‘Kiến nghị của người sống sót’ 대목 확인",
+      "note": "각기 다른 마을의 생존자들이 서로 만나기 어려웠던 사정과 도안득(주이찐)의 기억을 담았다. 응우옌떤런(빈안)이 사과와 생존자·유족에 대한 책임을 요구한 과정은 지방의회 관계자의 설명으로 전한다. 건의서 원본은 확인하지 못했다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-vi-phong-nhi-plaintiff",
+      "originalTitle": "Nguyễn Thị Thanh - người nông dân và chặng đường đến sự thật",
+      "url": "https://baodanang.vn/nguyen-thi-thanh-nguoi-nong-dan-va-chang-duong-den-su-that-3053635.html",
+      "language": "vi",
+      "genre": "news",
+      "type": "기사",
+      "linkKind": "article",
+      "published": "2023-02-18",
+      "creators": [
+        "Đoàn Hồng Lê"
+      ],
+      "evidenceFamily": "doan-hong-le-phong-nhi-2023",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-phong",
+        "e-suit",
+        "e-first"
+      ],
+      "topics": [
+        "civilian",
+        "justice",
+        "memory"
+      ],
+      "locator": "Tuổi thơ dữ dội · Đường đến sự thật · Niềm tin ở lương tri",
+      "title": "응우옌티탄(퐁니 마을)이 한국을 찾아 증언하고 소송을 내기까지",
+      "publisher": "꽝남 신문 · 다낭 신문 보관본",
+      "access": "당사자 회고와 1심 직후의 인물 기사 세 대목 확인",
+      "note": "응우옌티탄(퐁니 마을)은 오빠의 만류에도 2015년 한국에서 증언하기로 한 이유를 들려준다. 기사는 2020년 제소와 2023년 1심까지의 과정을 따라간다. 기사에 적힌 사건일은 1968년 2월 14일로, 아카이브와 판결 기록의 2월 12일과 다르다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-vi-mofa-phong-nhi-2025",
+      "originalTitle": "Họp báo thường kỳ ngày 13 tháng 2 năm 2025",
+      "url": "https://vnembassy-seoul.mofa.gov.vn/vi/web/guest/tin-chi-tiet/chi-tiet/hop-bao-thuong-ky-ngay-13-thang-2-nam-2025-46983-254.html",
+      "language": "vi",
+      "genre": "public",
+      "type": "공공·외교 자료",
+      "linkKind": "document",
+      "published": "2025-02-13",
+      "creators": [
+        "Bộ Ngoại giao Việt Nam"
+      ],
+      "evidenceFamily": "vietnam-mofa-briefing-20250213",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-appeal",
+        "e-phong"
+      ],
+      "topics": [
+        "civilian",
+        "justice"
+      ],
+      "locator": "II. TRẢ LỜI CÂU HỎI · 12. Hankook Ilbo",
+      "title": "퐁니 국가배상 항소심 이후 베트남 외교부의 답변",
+      "publisher": "베트남 외교부 · 주한 베트남대사관 게재",
+      "access": "정례 브리핑 제2부 한국일보 질문 12번과 답변 확인",
+      "note": "한국일보 기자가 응우옌티탄(퐁니 마을) 사건의 항소심과 한국 정부의 상고를 언급하며 입장을 물었다. 대변인은 전쟁 후유증을 해소할 실질적 조치를 요청했다. 상고 날짜는 질문에만 나오며 이 문서로 상고심 결과를 확인할 수 없다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-vi-son-tinh-two-memorials",
+      "originalTitle": "TRANG TRỌNG LỄ TƯỞNG NIỆM 60 NĂM VỤ THẢM SÁT DIÊN NIÊN – PHƯỚC BÌNH TẠI XÃ SƠN TỊNH",
+      "url": "https://sontinh.quangngai.gov.vn/tin-noi-bat/trang-trong-le-tuong-niem-60-nam-vu-tham-sat-dien-nien-phuoc-binh-tai-xa-son-tinh.html",
+      "language": "vi",
+      "genre": "public",
+      "type": "공공기관 자료",
+      "linkKind": "article",
+      "creators": [
+        "Yến Na"
+      ],
+      "evidenceFamily": "quangngai-dien-phuoc-commemoration",
+      "reviewScope": "web-text",
+      "relatedEventIds": [
+        "e-dien-nien",
+        "e-phuoc-binh"
+      ],
+      "topics": [
+        "civilian",
+        "memory",
+        "war"
+      ],
+      "locator": "Đoạn về hai ngày 09/10 và 13/10/1966 · hai bia ở Diên Niên và Phước Lộc",
+      "title": "선띤의 두 위령비와 프억빈·지엔니엔의 서로 다른 날짜",
+      "publisher": "꽝응아이성 선띤사 행정 포털",
+      "access": "공식 본문과 사진 설명 확인. 2026년 10월 9일은 추모일이며 게시일은 확인하지 못했다.",
+      "note": "선띤사 기록은 프억빈(현재 프억록)에서 1966년 10월 9일 68명, 지엔니엔에서 13일 112명이 희생됐다고 적는다. 60주기에는 지엔니엔과 프억록의 두 비석을 차례로 찾았다. 같은 행사를 전한 성 정부·방송 자료와 별개의 희생자 명부로 세지 않는다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "web-reviewed-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "study-vi-binh-duong-khat-vong",
+      "originalTitle": "Khát vọng hoà bình",
+      "url": "https://vanvn.vn/khat-vong-hoa-binh/",
+      "language": "vi",
+      "genre": "testimony",
+      "type": "증언",
+      "linkKind": "article",
+      "published": "2023-11-26",
+      "creators": [
+        "Phan Đức Nhạn"
+      ],
+      "evidenceFamily": "phan-duc-nhan-binh-duong-remembrance",
+      "reviewScope": "selected-passages",
+      "relatedEventIds": [
+        "e-trang-tram"
+      ],
+      "topics": [
+        "civilian",
+        "memory"
+      ],
+      "locator": "Lời giới thiệu · đoạn mở đầu về Trảng Tràm · ảnh “Kể chuyện Bình Dương”",
+      "title": "판득년이 쓴 꽝남성 빈즈엉의 전쟁 기억",
+      "publisher": "베트남작가협회",
+      "access": "편집자 서문, 회고문 첫 대목과 사진 설명 확인. 2023년 11월 26일은 표시된 갱신일이다.",
+      "note": "글은 2023년 11월 25일 빈즈엉의 합동 기일을 계기로 1969년 겨울의 학살을 되짚는다. 본문에는 지명이 Trảng Tràm으로, 아카이브에는 Trảng Trầm으로 적혀 있다. 같은 지역의 추모 문학으로 연결했다. 지명과 개별 희생자 명부의 일치 여부는 확인하지 못했다.",
+      "reviewBatch": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "collectionStatus": "limited-review-no-copy",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-sympathizer-en-paperback",
+      "workId": "work-sympathizer",
+      "editionOf": "b-sympathizer-en",
+      "editionKind": "paperback",
+      "originalTitle": "The Sympathizer",
+      "language": "en",
+      "genre": "novel",
+      "published": "2016-04-05",
+      "url": "https://groveatlantic.com/book/the-sympathizer/",
+      "isbn": "9780802124944",
+      "verificationUrls": [
+        "https://catalog.ncwlibraries.org/Record/378129"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "creatorIds": [
+        "p-viet-nguyen"
+      ],
+      "reviewScope": "publisher-metadata",
+      "title": "The Sympathizer — 영어 페이퍼백",
+      "publisher": "Grove Press",
+      "access": "출판사 서지와 도서관 목록 확인 · 책 본문 미열람",
+      "note": "『동조자』 영어 원작의 2016년 페이퍼백이다. 출판사에 따르면 2015년 양장본은 384쪽, 이 판본은 416쪽이므로 인용할 때 판본과 쪽수를 함께 확인해야 한다.",
+      "type": "소설",
+      "editionSeed": "editions-grove.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-sympathizer",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-nguyen-refugees-paperback",
+      "workId": "work-refugees",
+      "editionOf": "b-nguyen-refugees",
+      "editionKind": "paperback",
+      "originalTitle": "The Refugees",
+      "language": "en",
+      "genre": "short-fiction",
+      "published": "2018-01-02",
+      "url": "https://groveatlantic.com/book/the-refugees/",
+      "isbn": "9780802127365",
+      "verificationUrls": [
+        "https://ci.nii.ac.jp/ncid/BB26719255"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "creatorIds": [
+        "p-viet-nguyen"
+      ],
+      "reviewScope": "publisher-metadata",
+      "title": "The Refugees — 영어 페이퍼백",
+      "publisher": "Grove Press",
+      "access": "출판사 서지와 도서관 목록 확인 · 책 본문 미열람",
+      "note": "2017년 양장본으로 나온 단편집을 2018년에 영어 페이퍼백으로 다시 펴냈다. 출판사는 양장본을 224쪽, 페이퍼백을 240쪽으로 기록한다. 수록작의 변동 여부는 확인하지 않았다.",
+      "type": "단편소설집",
+      "editionSeed": "editions-grove.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-refugees",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-sympathizer-ko-1",
+      "workId": "work-sympathizer",
+      "translationOf": "b-sympathizer-en",
+      "editionKind": "volume",
+      "originalTitle": "동조자1",
+      "language": "ko",
+      "genre": "novel",
+      "published": "2018-06-11",
+      "url": "https://minumsa.minumsa.com/book/13171/",
+      "isbn": "9788937436666",
+      "verificationUrls": [
+        "https://dlib.data4library.kr/bookV?seq=3774177",
+        "https://minumsa.minumsa.com/book/23827/"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "creatorIds": [
+        "p-viet-nguyen"
+      ],
+      "translator": "김희용",
+      "reviewScope": "indexed-publisher-metadata",
+      "title": "동조자 1 — 한국어판",
+      "publisher": "민음사",
+      "access": "검색 색인에서 출판사·도서관 서지 확인 · 책 본문 미열람",
+      "note": "김희용이 옮긴 『The Sympathizer』의 두 권짜리 한국어판 중 첫 권이다. 이어지는 내용은 같은 날 나온 『동조자 2』에서 읽을 수 있다. 2023년에는 두 권을 합쳐 다시 출간했다.",
+      "type": "소설",
+      "editionSeed": "editions-grove.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-sympathizer",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-sympathizer-ko-2",
+      "workId": "work-sympathizer",
+      "translationOf": "b-sympathizer-en",
+      "editionKind": "volume",
+      "originalTitle": "동조자2",
+      "language": "ko",
+      "genre": "novel",
+      "published": "2018-06-11",
+      "url": "https://minumsa.minumsa.com/book/13173/",
+      "isbn": "9788937436673",
+      "verificationUrls": [
+        "https://minumsa.minumsa.com/book/13171/",
+        "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=151359063",
+        "https://minumsa.minumsa.com/book/23827/"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "creatorIds": [
+        "p-viet-nguyen"
+      ],
+      "translator": "김희용",
+      "reviewScope": "indexed-publisher-metadata",
+      "title": "동조자 2 — 한국어판",
+      "publisher": "민음사",
+      "access": "검색 색인에서 출판사·서점 서지 확인 · 책 본문 미열람",
+      "note": "김희용이 옮긴 『The Sympathizer』 한국어판의 두 번째 권으로, 『동조자 1』에서 이야기가 이어진다. 2023년 합본에는 두 권이 함께 실렸다.",
+      "type": "소설",
+      "editionSeed": "editions-grove.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-sympathizer",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-sympathizer-ko-combined",
+      "workId": "work-sympathizer",
+      "translationOf": "b-sympathizer-en",
+      "editionKind": "combined",
+      "originalTitle": "동조자",
+      "language": "ko",
+      "genre": "novel",
+      "published": "2023-05-30",
+      "url": "https://minumsa.minumsa.com/book/23827/",
+      "isbn": "9788937427862",
+      "verificationUrls": [
+        "https://dl.nanet.go.kr/detail/MONO12023000037413",
+        "https://minumsa.minumsa.com/book/13171/",
+        "https://minumsa.minumsa.com/book/13173/"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Viet Thanh Nguyen"
+      ],
+      "creatorIds": [
+        "p-viet-nguyen"
+      ],
+      "translator": "김희용",
+      "reviewScope": "indexed-publisher-metadata",
+      "title": "동조자 — 한국어 합본",
+      "publisher": "민음사",
+      "access": "검색 색인에서 민음사·국회도서관 서지 확인 · 책 본문 미열람",
+      "note": "민음사가 2018년에 두 권으로 펴낸 『동조자』를 새 표지로 한 권에 묶었다. 두 판본 모두 번역자는 김희용이다. 번역문이 달라졌는지는 확인하지 않았다.",
+      "type": "소설",
+      "editionSeed": "editions-grove.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-sympathizer",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "p-facing-dien-cai-dau-en",
+      "workId": "work-facing-it",
+      "editionOf": "p-facing-en",
+      "editionKind": "inclusion",
+      "originalTitle": "Facing It",
+      "containerTitle": "Dien Cai Dau",
+      "locator": "p. 63",
+      "language": "en",
+      "genre": "poetry",
+      "published": "2012-09-01",
+      "url": "https://muse.jhu.edu/book/17928",
+      "isbn": "9780819573780",
+      "verificationUrls": [
+        "https://www.weslpress.org/9780819573780/dien-cai-dau/"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Yusef Komunyakaa"
+      ],
+      "reviewScope": "table-of-contents",
+      "title": "시집 『Dien Cai Dau』에 실린 「Facing It」",
+      "publisher": "Wesleyan University Press · 전자책",
+      "access": "Project MUSE 목차와 출판사 서지 확인 · 이 판본의 본문 미열람",
+      "note": "Project MUSE 목차에서 유세프 코무냐카의 시 「Facing It」은 63쪽에 실려 있다. 2012년 9월 1일은 출판사가 밝힌 이 시집의 전자책 판매 시작일이다.",
+      "type": "시·시집",
+      "editionSeed": "editions-poetry.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-facing-it",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "p-facing-pleasure-dome-en",
+      "workId": "work-facing-it",
+      "editionOf": "p-facing-en",
+      "editionKind": "inclusion",
+      "originalTitle": "Facing It",
+      "containerTitle": "Pleasure Dome: New and Collected Poems",
+      "locator": "pp. 234–236",
+      "language": "en",
+      "genre": "poetry",
+      "published": "2013-09-15",
+      "url": "https://muse.jhu.edu/book/28521",
+      "isbn": "9780819574725",
+      "verificationUrls": [
+        "https://www.weslpress.org/9780819574725/pleasure-dome/",
+        "https://poetrysociety.org/poems/facing-it"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Yusef Komunyakaa"
+      ],
+      "reviewScope": "table-of-contents",
+      "title": "시선집 『Pleasure Dome』에 다시 실린 「Facing It」",
+      "publisher": "Wesleyan University Press · 전자책",
+      "access": "Project MUSE 목차와 출판사 서지 확인 · 이 판본의 본문 미열람",
+      "note": "『Dien Cai Dau』의 시 「Facing It」이 이 시선집에도 실렸다. Project MUSE 목차에는 234~236쪽으로 표시된다. 2013년 9월 15일은 출판사가 밝힌 이 시선집의 전자책 판매 시작일이다.",
+      "type": "시·시집",
+      "editionSeed": "editions-poetry.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-facing-it",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-sorrow-vi-1992",
+      "workId": "work-sorrow",
+      "editionOf": "b-sorrow-vi",
+      "editionKind": "alternate",
+      "originalTitle": "Thân phận của tình yêu",
+      "language": "vi",
+      "genre": "novel",
+      "published": "1992",
+      "url": "https://libol.hnue.edu.vn/Detail.aspx?id=4455",
+      "verificationUrls": [
+        "https://www.nxbtre.com.vn/tac-gia/bao-ninh-4641/"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "reviewScope": "catalog-metadata",
+      "title": "Thân phận của tình yêu — 베트남어 옛 제목",
+      "publisher": "바오 닌 / Nhà xuất bản Hội Nhà văn",
+      "access": "하노이사범대학교 도서관 서지와 출판사 작가 소개 확인 · 본문 미열람",
+      "note": "『전쟁의 슬픔』은 베트남에서 처음에 『Thân phận của tình yêu』라는 제목으로 나왔다. 하노이사범대학교 도서관이 소장한 이 책은 그 제목으로 1992년에 두 번째로 인쇄한 판본이다.",
+      "type": "소설",
+      "editionSeed": "editions-sorrow.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-sorrow-ko-1994",
+      "workId": "work-sorrow",
+      "translationOf": "b-sorrow-vi",
+      "editionKind": "translation",
+      "originalTitle": "정글",
+      "language": "ko",
+      "genre": "novel",
+      "published": "1994",
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002943520",
+      "verificationUrls": [
+        "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002661115"
+      ],
+      "linkKind": "journal",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "translator": "최종민",
+      "reviewScope": "abstract-only",
+      "title": "정글 — 최종민 옮김",
+      "publisher": "바오 닌 / 청음",
+      "access": "한국어 번역사 연구 두 편의 초록 확인 · 책과 논문 본문 미열람",
+      "note": "최종민이 영어판을 바탕으로 옮긴 『전쟁의 슬픔』의 첫 한국어 번역본이다. 1994년에는 『정글』이라는 제목으로 나왔다. 1999년과 2012년에는 다른 번역자들이 『전쟁의 슬픔』이라는 제목으로 새로 옮겼다.",
+      "type": "소설",
+      "editionSeed": "editions-sorrow.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-sorrow-ko-1999",
+      "workId": "work-sorrow",
+      "translationOf": "b-sorrow-vi",
+      "editionKind": "retranslation",
+      "originalTitle": "전쟁의 슬픔",
+      "language": "ko",
+      "genre": "novel",
+      "published": "1999",
+      "url": "https://www.yes24.com/product/goods/59905",
+      "isbn": "9788995033364",
+      "verificationUrls": [
+        "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002943520",
+        "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002661115",
+        "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01091781"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "translator": "박찬규",
+      "reviewScope": "catalog-metadata",
+      "title": "전쟁의 슬픔 — 박찬규 옮김",
+      "publisher": "바오 닌 / 예담",
+      "access": "예스24 서지와 번역 연구 초록 확인 · 책과 논문 본문 미열람",
+      "note": "1994년 『정글』로 소개된 소설을 박찬규가 다시 옮겼다. 번역 연구에 따르면 프랑스어판과 영어판을 참고했다. 같은 제목의 2012년판은 하재홍이 베트남어에서 직접 옮긴 별도의 번역이다.",
+      "type": "소설",
+      "editionSeed": "editions-sorrow.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-sorrow-vi-special-2022",
+      "workId": "work-sorrow",
+      "editionOf": "b-sorrow-vi",
+      "editionKind": "special",
+      "originalTitle": "Nỗi buồn chiến tranh (bản đặc biệt)",
+      "language": "vi",
+      "genre": "novel",
+      "published": "2022",
+      "url": "https://www.nxbtre.com.vn/sach/noi-buon-chien-tranh-ban-dac-biet-146545.html",
+      "isbn": "9786041202252",
+      "verificationUrls": [
+        "https://www.nxbtre.com.vn/sach/noi-buon-chien-tranh-146557.html"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Bảo Ninh"
+      ],
+      "reviewScope": "publisher-metadata",
+      "title": "전쟁의 슬픔 — 베트남어 특별판",
+      "publisher": "바오 닌 / Nhà xuất bản Trẻ",
+      "access": "출판사의 특별판·일반판 서지 확인 · 본문 미대조",
+      "note": "Trẻ 출판사가 2022년에 낸 280쪽짜리 특별판이다. 같은 해 나온 348쪽짜리 일반판과 ISBN이 다르다. 출판사의 ‘1쇄’ 표시는 이 특별판에 해당한다. 본문이 달라졌는지는 확인하지 않았다.",
+      "type": "소설",
+      "editionSeed": "editions-sorrow.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature"
+      ],
+      "evidenceFamily": "work-sorrow",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "not-checked"
+    },
+    {
+      "id": "b-vuong-earth-ko-2019",
+      "workId": "work-vuong-earth",
+      "translationOf": "b-vuong-earth",
+      "editionKind": "translation",
+      "originalTitle": "지상에서 우리는 잠시 매혹적이다",
+      "language": "ko",
+      "genre": "novel",
+      "published": "2019-09-14",
+      "url": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=895248&ty=B",
+      "isbn": "9788952739001",
+      "verificationUrls": [
+        "https://www.yes24.com/product/goods/78887435"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Ocean Vuong"
+      ],
+      "creatorIds": [
+        "p-vuong"
+      ],
+      "translator": "김목인",
+      "reviewScope": "catalog-metadata",
+      "title": "지상에서 우리는 잠시 매혹적이다 — 시공사판",
+      "publisher": "시공사",
+      "access": "KAIST 도서관 서지와 예스24 발행일 확인 · 본문 미열람",
+      "note": "KAIST 도서관은 영어 원제 On Earth We’re Briefly Gorgeous와 옮긴이 김목인을 함께 기재한다. 2025년 인플루엔셜판과 제목과 옮긴이가 같지만 출판사와 ISBN이 다르다.",
+      "type": "소설",
+      "editionSeed": "editions-vuong.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-vuong-earth",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-vuong-earth-ko-2025",
+      "workId": "work-vuong-earth",
+      "translationOf": "b-vuong-earth",
+      "editionKind": "translation",
+      "originalTitle": "지상에서 우리는 잠시 매혹적이다",
+      "language": "ko",
+      "genre": "novel",
+      "published": "2025-12-30",
+      "url": "https://library.busan.go.kr/hub/gsmbooks/search/detail.do?manageCode=BQ&regNo=ADY000096020",
+      "isbn": "9791168343467",
+      "verificationUrls": [
+        "https://www.yes24.com/product/goods/170726693"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Ocean Vuong"
+      ],
+      "creatorIds": [
+        "p-vuong"
+      ],
+      "translator": "김목인",
+      "reviewScope": "catalog-metadata",
+      "title": "지상에서 우리는 잠시 매혹적이다 — 인플루엔셜판",
+      "publisher": "인플루엔셜",
+      "access": "부산시 공공도서관 서지와 예스24 발행일 확인 · 본문 미열람",
+      "note": "인플루엔셜에서 2025년에 펴낸 한국어판이다. 2019년 시공사판과 마찬가지로 김목인이 옮겼다. 두 판본 사이에 번역문이 달라졌는지는 확인하지 않았다.",
+      "type": "소설",
+      "editionSeed": "editions-vuong.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-vuong-earth",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-vuong-earth-vi-2021",
+      "workId": "work-vuong-earth",
+      "translationOf": "b-vuong-earth",
+      "editionKind": "translation",
+      "originalTitle": "Một thoáng ta rực rỡ ở nhân gian",
+      "language": "vi",
+      "genre": "novel",
+      "published": "2021",
+      "url": "https://nhanam.vn/mot-thoang-ta-ruc-ro-o-nhan-gian-1",
+      "verificationUrls": [
+        "https://nlv.gov.vn/dmdocuments/tmqg-06-2022.pdf#page=222"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Ocean Vuong"
+      ],
+      "creatorIds": [
+        "p-vuong"
+      ],
+      "translator": "khánh nguyên",
+      "reviewScope": "publisher-metadata",
+      "title": "Một thoáng ta rực rỡ ở nhân gian — 2021년 베트남어판",
+      "publisher": "Nhà xuất bản Hội Nhà văn · Nhã Nam",
+      "access": "냐남 도서 정보와 베트남 국립도서관 국가서지 확인 · 본문 미열람",
+      "note": "베트남 국립도서관의 국가서지 2909번은 이 책의 영어 원제를 On Earth We’re Briefly Gorgeous로, 옮긴이를 Khánh Nguyên으로 기록한다. 냐남은 번역자 이름을 소문자로 쓴다.",
+      "type": "소설",
+      "editionSeed": "editions-vuong.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-vuong-earth",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-vuong-earth-vi-2024",
+      "workId": "work-vuong-earth",
+      "translationOf": "b-vuong-earth",
+      "editionKind": "translation",
+      "originalTitle": "Một thoáng ta rực rỡ ở nhân gian",
+      "language": "vi",
+      "genre": "novel",
+      "published": "2024",
+      "url": "https://www.emiclib.com/Item/ItemDetail/1218909",
+      "isbn": "9786043062014",
+      "verificationUrls": [
+        "https://nlv.gov.vn/dmdocuments/tmqg-06-2022.pdf#page=222"
+      ],
+      "linkKind": "catalog",
+      "creators": [
+        "Ocean Vuong"
+      ],
+      "creatorIds": [
+        "p-vuong"
+      ],
+      "translator": "Khánh Nguyên",
+      "reviewScope": "catalog-metadata",
+      "title": "Một thoáng ta rực rỡ ở nhân gian — 2024년 베트남어판",
+      "publisher": "Nhà xuất bản Hội Nhà văn · Nhã Nam",
+      "access": "도서관 목록의 원제와 판본 정보 확인 · 본문 미열람",
+      "note": "2024년판 서지에는 영어 원제와 번역자 Khánh Nguyên이 함께 기재돼 있다. ISBN 9786043062014는 이 기록에서 확인한 2024년판에만 표시한다.",
+      "type": "소설",
+      "editionSeed": "editions-vuong.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-vuong-earth",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
+    },
+    {
+      "id": "b-vuong-earth-vi-2025-special",
+      "workId": "work-vuong-earth",
+      "translationOf": "b-vuong-earth",
+      "editionKind": "special",
+      "originalTitle": "Một thoáng ta rực rỡ ở nhân gian (Sách in ấn bản đặc biệt 20 năm)",
+      "language": "vi",
+      "genre": "novel",
+      "published": "2025",
+      "url": "https://nhanam.vn/mot-thoang-ta-ruc-ro-o-nhan-gian-sach-in-an-ban-dac-biet-20-nam",
+      "verificationUrls": [
+        "https://nhanam.vn/mot-thoang-ta-ruc-ro-o-nhan-gian-1",
+        "https://nlv.gov.vn/dmdocuments/tmqg-06-2022.pdf#page=222"
+      ],
+      "linkKind": "publisher",
+      "creators": [
+        "Ocean Vuong"
+      ],
+      "creatorIds": [
+        "p-vuong"
+      ],
+      "translator": "khánh nguyên",
+      "reviewScope": "publisher-metadata",
+      "title": "Một thoáng ta rực rỡ ở nhân gian — 2025년 특별판",
+      "publisher": "Nhã Nam · 도서 목록",
+      "access": "냐남 특별판과 일반판 도서 정보 확인 · 본문 미열람",
+      "note": "냐남은 2025년 특별판에 ‘ấn bản đặc biệt 20 năm’이라는 표시를 붙였다. 2021년판과 같은 베트남어 제목과 번역자 khánh nguyên을 확인했다. 본문 수정 여부는 확인하지 않았다.",
+      "type": "소설",
+      "editionSeed": "editions-vuong.json",
+      "reviewedAt": "2026-12-17",
+      "checkedAt": "2026-12-17",
+      "collectionStatus": "metadata-only-text-unread",
+      "topics": [
+        "literature",
+        "translation"
+      ],
+      "evidenceFamily": "work-vuong-earth",
+      "editionCheckedAt": "2026-12-17",
+      "translationStatus": "verified"
     }
   ],
   "people": [
@@ -16478,7 +18041,12 @@
       "sourceIds": [
         "b-sympathizer-en",
         "b-nguyen-refugees",
-        "b-nguyen-nothing"
+        "b-nguyen-nothing",
+        "b-sympathizer-en-paperback",
+        "b-nguyen-refugees-paperback",
+        "b-sympathizer-ko-1",
+        "b-sympathizer-ko-2",
+        "b-sympathizer-ko-combined"
       ],
       "aliases": [
         "Nguyễn Thanh Việt"
@@ -16493,7 +18061,12 @@
       "personKind": "author",
       "sourceIds": [
         "b-vuong-earth",
-        "b-vuong-night"
+        "b-vuong-night",
+        "b-vuong-earth-ko-2019",
+        "b-vuong-earth-ko-2025",
+        "b-vuong-earth-vi-2021",
+        "b-vuong-earth-vi-2024",
+        "b-vuong-earth-vi-2025-special"
       ],
       "aliases": [],
       "name": "오션 브엉",
@@ -16549,7 +18122,9 @@
       "personKind": "author",
       "sourceIds": [
         "a-yoon-memory",
-        "a-yoon-life"
+        "a-yoon-life",
+        "study-ko-yoon-tribunal",
+        "study-ko-yoon-memorials"
       ],
       "aliases": [
         "Yoon Chung Ro"

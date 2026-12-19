@@ -1,0 +1,114 @@
+.gl {
+  --forest: #204b3e;
+  --clay: #8a4129;
+  max-width: 1072px;
+  margin-inline: auto;
+  padding: clamp(24px,4vw,54px) 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.gl :where(h1,h2,h3,p,ol,ul) { margin: 0; }
+.gl :is(h1,h2,h3) { color: #1b392f; letter-spacing: -.035em; line-height: 1.38; text-wrap: pretty; }
+.gl :is(h1,h2,h3,b):lang(ko) { word-break: keep-all; }
+.gl h1,.gl h2 { font-family: var(--serif); font-weight: 650; }
+.gl h1 { margin-top: 4px; font-size: clamp(1.8rem,3.5vw,2.75rem); }
+.gl h2 { font-size: clamp(1.38rem,2.55vw,1.95rem); }
+.gl h3 { font-size: 1.08rem; }
+.gl button { background: transparent; border: 0; padding: 0; min-height: 44px; text-align: start; overflow-wrap: anywhere; }
+.gl :is(button,summary,a):hover { text-decoration: underline; text-underline-offset: 4px; }
+.gl :is(input,select) { background: var(--surface); border: 1px solid #a6b2a7; min-width: 0; border-radius: 5px; min-height: 44px; }
+.gl summary { color: var(--forest); cursor: pointer; padding-block: 9px; font-weight: 600; }
+.gl-kicker,.gl-cap { color: var(--clay); font-weight: 650; font-size: .87rem; }
+.gl-lead { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px 45px; flex-wrap: wrap; }
+.gl-lead>div { flex: 1 1 25rem; }
+.gl-form { display: flex; min-width: 0; flex: 1 1 26rem; }
+.gl-form input { padding: 10px 13px; flex: 1; height: 52px; border-radius: 5px 0 0 5px; border-color: var(--forest); }
+.gl-form button { display: flex; align-items: center; justify-content: center; gap: .4em; padding-inline: 1.2em; border-radius: 0 5px 5px 0; color: white; background: var(--forest); font-weight: 600; }
+.gl-questions { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 28px; }
+.gl-questions[hidden] { display: none; }
+.gl-questions[hidden] + .gl-tabs { margin-top: 24px; }
+.gl-questions button { border: 1px solid #becbc0; font-size: .88rem; color: #36594c; border-radius: 22px; min-height: 40px; padding: 6px 15px; }
+.gl-questions [aria-pressed=true] { background: #e4ebe1; border-color: #597968; color: #1b4335; font-weight: 650; }
+.gl-tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-bottom: 1px solid #aebcb1; }
+.gl-tabs button { display: flex; align-items: center; justify-content: center; gap: .55rem; padding: .75rem .35rem; font-size: 1.06rem; color: #53655b; border-bottom: 3px solid transparent; margin-bottom: -1px; text-align: center; line-height: 1.35; font-weight: 600; }
+.gl-tabs span { flex-shrink: 0; width: 1.64rem; height: 1.64rem; display: grid; place-items: center; border: 1px solid #aec2b1; border-radius: 50%; font: 600 .83rem Georgia,serif; }
+.gl-tabs [aria-pressed=true] { color: var(--forest); border-color: var(--forest); }
+.gl-tabs [aria-pressed=true] span { color: white; background: var(--forest); border-color: var(--forest); }
+.gl-results { padding: clamp(20px,3vw,38px) 0; }
+.gl-prompt { font-size: 1.1rem; max-width: 54em; margin-bottom: 20px; }
+.gl-starters,.gl-choices { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,24rem),1fr)); gap: 12px; }
+.gl-starters button,.gl-choices button { background: var(--surface); border: 1px solid var(--line); padding: 18px 20px; border-radius: 7px; }
+.gl-starters button { font-family: var(--serif); font-size: 1.16rem; font-weight: 600; display: flex; justify-content: space-between; gap: 12px; }
+.gl-choices :is(span,small,b) { display: block; }
+.gl-choices b { margin: 5px 0; }
+.gl-answer,.gl-path { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); align-items: start; gap: clamp(22px,4.4vw,62px); }
+.gl-answer article { padding-top: 8px; }
+.gl-answer h2 { margin-block: 9px 20px; }
+.gl-prose { font-size: 1.13rem; line-height: 1.85; max-width: 46em; }
+.gl-actions,.gl-arrows { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin-top: 25px; font-weight: 650; font-size: .94rem; }
+.gl-actions button { padding: 9px 17px; color: white; background: var(--forest); border-radius: 5px; }
+.gl-sources h3 { font-size: .93rem; color: var(--muted); padding-bottom: 10px; }
+.gl-sources ol,.gl-path ol { padding: 0; list-style: none; }
+.gl-sources li { padding: 14px 0; display: flex; align-items: baseline; gap: 14px; font-size: .93rem; border-top: 1px solid var(--line); }
+.gl-sources li:first-child { border-color: #92a497; }
+.gl-number { flex-shrink: 0; font: 1rem Georgia,serif; color: var(--clay); }
+.gl-sources li b,.gl-sources small,.gl-review strong,.gl-credit small,.gl-path button small { display: block; }
+.gl-sources li b { font-size: 1.01rem; margin-bottom: 4px; }
+.gl small,.gl-note,.gl-review { font-size: .87rem; line-height: 1.62; color: var(--muted); }
+.gl small { margin-top: 3px; }
+.gl-note { margin-top: 10px; }
+.gl-record { color: #245742; text-decoration-color: #83a091; }
+.gl-path-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+.gl-path-head h2 { flex: 1 1 24rem; }
+.gl-path-head label { display: grid; gap: 5px; width: min(100%,24rem); font-size: .86rem; color: var(--muted); }
+.gl-target { max-width: 100%; }
+.gl-target[open] { width: 100%; }
+.gl-target input { padding: 10px; color: var(--ink); }
+.gl-targets { display: grid; margin-block: 12px; }
+.gl-targets button { padding-block: 8px; border-top: 1px solid var(--line); }
+.gl-targets button[aria-pressed=true] { font-weight: 650; background: #e4ece2; }
+.gl-targets small { margin-inline-end: 1rem; }
+.gl-path { margin-top: 21px; grid-template-columns: minmax(0,1fr) minmax(0,1.07fr); }
+.gl-path li { position: relative; }
+.gl-path li:not(:first-child)::before { content:''; position: absolute; border-inline-start: 1px solid #96ad9d; height: 2.3rem; left: 27px; top: 0; }
+.gl-path ol button { display: flex; align-items: center; position: relative; gap: 15px; width: 100%; padding: 10px 12px; background: #f7f6f0; border: 1px solid #cbd2c8; border-radius: 6px; }
+.gl-path ol button[aria-pressed=true] { background: #e2ebe1; border-color: #477360; }
+.gl-point { display: grid; place-items: center; flex: 0 0 30px; height: 30px; border-radius: 50%; background: #e4e8df; font-size: .9rem; }
+.gl-path [aria-pressed=true] .gl-point { background: var(--forest); color: white; }
+.gl-path button small { margin: 0 0 2px; font-variant-numeric: tabular-nums; }
+.gl-relation { margin-inline-start: 42px; padding-block: 5px; color: var(--clay); font-size: .84rem; font-weight: 600; }
+.gl-side,.gl-evidence { padding: clamp(16px,2.3vw,26px); border: 1px solid var(--line); background: var(--surface); border-radius: 7px; }
+.gl-side>h3,.gl-evidence h3 { margin: 8px 0 15px; font-size: 1.2rem; }
+.gl-side .gl-sources { margin-top: 18px; }
+.gl-arrows { margin-top: 8px; border-top: 1px solid var(--line); justify-content: space-between; }
+.gl-arrows button:disabled { opacity: .45; text-decoration: none; }
+.gl-check { margin: 14px 0 22px; max-width: 64em; font-size: 1.04rem; }
+.gl-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 15px; }
+.gl-evidence { display: flex; flex-direction: column; border-top: 3px solid #547562; }
+.gl-evidence>p { margin-bottom: 20px; }
+.gl-credit { font-size: .93rem; margin-top: auto; border-top: 1px solid var(--line); padding-top: 15px; }
+.gl-review { margin-top: 9px; }
+.gl-review strong { margin-top: 4px; color: var(--clay); }
+.gl-external { margin-top: 14px; align-self: flex-start; font-weight: 600; font-size: .93rem; }
+.gl-extra,.gl-rest,.gl-foot { font-size: .92rem; }
+.gl-dispute summary { color: var(--clay); }
+.gl-rest { margin-top: 16px; }
+.gl-foot { border-top: 1px solid var(--line); padding-top: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px; }
+.gl-foot details { flex: 1 1 24rem; }
+.gl-foot p { max-width: 48em; }
+@media (max-width: 740px) {
+  .gl-answer,.gl-path { grid-template-columns: minmax(0,1fr); }
+  .gl h1 { font-size: 1.78rem; }
+  .gl-questions { margin: 14px 0; gap: 6px; }
+  .gl-questions button { font-size: .82rem; padding: 6px 12px; }
+  .gl-tabs button { font-size: .92rem; flex-direction: column; gap: 6px; }
+  .gl-form button { padding-inline: .8rem; }
+  .gl-form input { padding-inline: 10px; }
+  .gl-prose { font-size: 1.04rem; }
+  .gl-path ol button { padding-block: 8px; }
+  .gl-relation { padding-block: 3px; }
+}
+@media (max-width: 430px) {
+  .gl-form svg { display: none; }
+  .gl-tabs button:lang(ko) { word-break: keep-all; }
+}
