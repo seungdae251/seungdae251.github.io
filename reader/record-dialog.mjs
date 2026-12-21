@@ -7,7 +7,7 @@ import {courses} from './stories.mjs';
 // A language change may mount a new controller on the same dialog.
 const controllers = new WeakMap();
 
-export function mountRecordDialog({data, bundle, lang, t, esc, archiveURL, courseURL, storiesURL, archiveLinks = false, thumbnailFor, exploreURL}) {
+export function mountRecordDialog({data, bundle, lang, t, esc, archiveURL, courseURL, storiesURL, placesURL, archiveLinks = false, thumbnailFor, exploreURL}) {
   const dialog = document.querySelector('#preview-record');
   const body = dialog.querySelector('#preview-record-body');
   controllers.get(dialog)?.abort();
@@ -55,7 +55,8 @@ export function mountRecordDialog({data, bundle, lang, t, esc, archiveURL, cours
   function originalViews(record) {
     if (!archiveLinks) return archiveLink(record,'timeline','selected-detail','boardOpenArchive');
     const links = [archiveLink(record,'timeline','selected-detail','timelineTab')];
-    links.push(archiveLink(record,'map','atlas-stage','mapTab',{'map-basemap':'outline'}));
+    if(placesURL) links.push(`<a class="btn detail-full" href="${esc(placesURL+'&event='+encodeURIComponent(record.id))}">${esc(t('mpOpen'))} →</a>`);
+    else links.push(archiveLink(record,'map','atlas-stage','mapTab',{'map-basemap':'outline'}));
     if (record.kind === '민간인 학살') {
       links.push(archiveLink(record,'tree','village-relationships','treeTab'));
     } else if (courses.find(course => course.id === 'voices').steps.some(step => step.id === record.id)) {

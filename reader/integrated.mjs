@@ -6,7 +6,7 @@ import {mountRecordDialog} from './record-dialog.mjs';
 
 const languages = {ko:'한국어', vi:'Tiếng Việt', en:'English'};
 const tools = [
-  ['mapTab', 'map'], ['treeTab', 'tree'], ['sourcesTab', 'sources'],
+  ['treeTab', 'tree'], ['sourcesTab', 'sources'],
   ['dbTab', 'database'], ['ragTab', 'graphrag'],
 ];
 
@@ -18,20 +18,21 @@ export async function mountIntegrated(root, ctx) {
   const archivePath = published ? './archive.html' : '../index.html';
   const archiveURL = archivePath + '?lang=' + lang;
   // A saved archive tool link can be opened on the preview path as well.
-  if (tools.some(([, key]) => view === key) || params.get('orientation') === 'horizontal') {
+  if (view === 'map' || tools.some(([, key]) => view === key) || params.get('orientation') === 'horizontal') {
     location.replace(archivePath + location.search + location.hash);
     return;
   }
-  const section = ['compare','timeline','period'].includes(view) ? 'timeline' : ['stories','literature','connections'].includes(view) ? view : 'home';
-  const navKeys = {home:'previewSearchNav',timeline:'previewPeriodNav',stories:'previewStoriesNav',literature:'lrNav'};
+  const section = ['compare','timeline','period'].includes(view) ? 'timeline' : ['places','stories','literature','connections'].includes(view) ? view : 'home';
+  const navKeys = {home:'previewSearchNav',timeline:'previewPeriodNav',places:'mpNav',stories:'previewStoriesNav',literature:'lrNav'};
   const homeURL = (published ? './' : 'integrated.html') + '?lang=' + lang;
   const exploreURL = homeURL + '&view=connections';
   const timelineURL = () => homeURL + (published ? '&view=period' : '&view=timeline');
   const storiesURL = homeURL + '&view=stories';
   const courseURL = (id, step = 1) => storiesURL + '&course=' + encodeURIComponent(id) + '&step=' + encodeURIComponent(step);
-  const navURLs = {home:homeURL, timeline:timelineURL(), stories:storiesURL, literature:homeURL + '&view=literature'};
+  const placesURL = homeURL + '&view=places';
+  const navURLs = {home:homeURL, timeline:timelineURL(), places:placesURL, stories:storiesURL, literature:homeURL + '&view=literature'};
   const links = tools.map(([label, key]) =>
-    `<a href="${esc(archiveURL + '&view=' + key + (key === 'map' ? '&map-basemap=outline' : '') + '#explore')}">${esc(t(label))}</a>`
+    `<a href="${esc(archiveURL + '&view=' + key + '#explore')}">${esc(t(label))}</a>`
   ).join('');
   document.documentElement.lang = lang;
   document.title = section === 'home' ? t('pageTitle') : t(section==='connections'?'glNav':navKeys[section]) + ' · ' + t('brand');
@@ -51,7 +52,7 @@ export async function mountIntegrated(root, ctx) {
         <a href="../board.html?lang=${lang}">${esc(t('boardTab'))}</a>
         <a href="../visual-search.html?lang=${lang}">${esc(t('visualLink'))}</a></div></details>
     </nav>
-    <main id="integrated-main" tabindex="-1">${['home','literature','connections'].includes(section) ? '' : `<div class="preview-intro">
+    <main id="integrated-main" tabindex="-1">${['home','places','literature','connections'].includes(section) ? '' : `<div class="preview-intro">
       <h1>${esc(t(section === 'timeline' ? 'previewPeriodHeading' : 'previewStoriesHeading'))}</h1>
       <p>${esc(t(section === 'timeline' ? 'previewPeriodIntro' : 'previewStoriesIntro'))}</p></div>`}
       <div id="integrated-view"></div></main></div>
@@ -76,11 +77,12 @@ export async function mountIntegrated(root, ctx) {
   const portrait = section === 'home' && !published
     ? (await import('./foundation-portraits.mjs')).foundationPortraits(ctx) : undefined;
   const thumbnailFor = section === 'home' ? searchImages(ctx, portrait) : null;
-  const dialog = mountRecordDialog({...ctx, archiveURL, courseURL, storiesURL, archiveLinks:true, thumbnailFor,
+  const dialog = mountRecordDialog({...ctx, archiveURL, courseURL, storiesURL, placesURL, archiveLinks:true, thumbnailFor,
     exploreURL:section==='connections'?null:exploreURL});
   const viewCtx = {...ctx, ...dialog, integrated:true, archiveURL, storiesURL, courseURL, timelineURL, thumbnailFor};
   const target = root.querySelector('#integrated-view');
   if (section === 'home') mountHome(target, viewCtx);
+  if (section === 'places') await (await import('./places.mjs')).mount(target,viewCtx);
   if (section === 'timeline') mountTimeline(target, viewCtx);
   if (section === 'stories') mountCourse(target, viewCtx);
   if (section === 'literature') (await import('./literature.mjs')).mount(target, viewCtx);

@@ -32,7 +32,7 @@ function loadGoogle(key,language) {
 }
 const glyphs = group => group.symbols.map(key=>`<span style="color:${SYMBOLS[key].color}">${SYMBOLS[key].glyph}</span>`).join('');
 
-function landPath(feature) {
+export function landPath(feature) {
   const polygons = feature.geometry.type === 'Polygon' ? [feature.geometry.coordinates] : feature.geometry.coordinates;
   const rings = polygons.flatMap(polygon => polygon.map(ring => ring.map(([lng, lat], i) => {
     const point = project({lng, lat});
@@ -219,6 +219,12 @@ export function mountAtlas({root,events,sources=[],people=[],atlas,world,filters
     }).join('')}${picked.length>1?`<button class="outline-button" data-atlas-action="group-fit">${u('mapExpandGroup')}</button>`:''}`;
     for(const e of picked){
       const place=mapLocation(e,atlas),article=root.querySelector(`[data-popup-record="${e.id}"]`);
+      const reader=document.body.hasAttribute('data-public-reader')?'./':'previews/integrated.html';
+      const peopleLink=document.createElement('a');
+      peopleLink.href=reader+'?lang='+language+'&view=places&event='+encodeURIComponent(e.id);
+      peopleLink.textContent=t('mpOpen')+' →';
+      peopleLink.className='atlas-popup-source';
+      article.querySelector('.atlas-popup-review').before(peopleLink);
       if(!place)continue;
       article.querySelector('.atlas-location-note').insertAdjacentHTML('afterend',`<p class="atlas-location-note">${u('mapCoordinates')}: ${place.lat.toFixed(4)}, ${place.lng.toFixed(4)}<br>${u(place.sourceReviewScope==='indexed-entry'?'mapIndexedCoordinate':'mapReadCoordinate')}</p><details class="atlas-spatial-evidence"><summary>${u('mapLocationEvidence')}</summary><p>${esc(e.locationNote)}</p>${(atlas.events[e.id]?.placeEvidenceSourceIds||e.sourceIds).map(id=>sources.find(s=>s.id===id)).filter(Boolean).map(s=>`<a class="atlas-popup-source" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a>`).join('')}${(atlas.events[e.id]?.additionalEvidence||[]).map(s=>`<a class="atlas-popup-source" href="${safeURL(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.originalTitle)} ↗<small>${esc(s.note[language])}</small></a>`).join('')}</details>`);
     }
